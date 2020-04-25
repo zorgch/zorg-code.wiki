@@ -1,7 +1,8 @@
 ## zorg Code Doku
-Last update `April 25th, 2020 at 11:23`
+Last update `April 25th, 2020 at 11:41`
 
-### [Namespaces](Namespaces)
+### Namespaces
+##### [\\](Namespaces)
 ##### [Command](ns-Command)
 
 ##### [Command](ns-Command)
