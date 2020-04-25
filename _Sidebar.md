@@ -1,10 +1,10 @@
 ### [API documentation](Home)
 
-[Command](namespaces/Command)
-[Library](namespaces/Library)
-[Listener](namespaces/Listener)
-[MVC](namespaces/MVC)
-[ReCaptcha](namespaces/ReCaptcha)
+[Command](ns-Command)
+[Library](ns-Library)
+[Listener](ns-Listener)
+[MVC](ns-MVC)
+[ReCaptcha](ns-ReCaptcha)
 
 ---
 ### Graphs
@@ -15,7 +15,5 @@
 ### Reports
 
 [Errors (131)](Errors)
-
 [Deprecated (0)](Deprecated)
-
 [Markers (3)](Markers)

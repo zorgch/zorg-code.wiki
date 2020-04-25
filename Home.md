@@ -1,253 +1,254 @@
-## zorg Code Doku
+## Documentation
+Last update `April 25th, 2020 at 11:20`
 
 ### [Namespaces](Namespaces)
-##### [Command](namespaces/Command)
+##### [Command](ns-Command)
 
-##### [Command](namespaces/Command)
+##### [Command](ns-Command)
 
-##### [Connection](namespaces/Connection)
+##### [Connection](ns-Connection)
 
-##### [Controller](namespaces/Controller)
+##### [Controller](ns-Controller)
 
-##### [IRC](namespaces/IRC)
+##### [IRC](ns-IRC)
 
-##### [Library](namespaces/Library)
+##### [Library](ns-Library)
 
-##### [Listener](namespaces/Listener)
+##### [Listener](ns-Listener)
 
-##### [Listener](namespaces/Listener)
+##### [Listener](ns-Listener)
 
-##### [MVC](namespaces/MVC)
+##### [MVC](ns-MVC)
 
-##### [ReCaptcha](namespaces/ReCaptcha)
+##### [ReCaptcha](ns-ReCaptcha)
 
-##### [RequestMethod](namespaces/RequestMethod)
+##### [RequestMethod](ns-RequestMethod)
 
 
 
 
 ### Classes
-##### [Activities](classes/Activities)
+##### [Activities](class-Activities)
 
-##### [Addle](classes/Addle)
+##### [Addle](class-Addle)
 
-##### [Anficker](classes/Anficker)
+##### [Anficker](class-Anficker)
 
-##### [Anficker](classes/Anficker)
+##### [Anficker](class-Anficker)
 
-##### [Astro_Sunrise](classes/Astro_Sunrise)
+##### [Astro_Sunrise](class-Astro_Sunrise)
 
-##### [Autoloader](classes/Autoloader)
+##### [Autoloader](class-Autoloader)
 
-##### [Base](classes/Base)
+##### [Base](class-Base)
 
-##### [Base](classes/Base)
+##### [Base](class-Base)
 
-##### [Books](classes/Books)
+##### [Books](class-Books)
 
-##### [Bot](classes/Bot)
+##### [Bot](class-Bot)
 
-##### [Bugtracker](classes/Bugtracker)
+##### [Bugtracker](class-Bugtracker)
 
-##### [Bugtracker](classes/Bugtracker)
+##### [Bugtracker](class-Bugtracker)
 
-##### [Comment](classes/Comment)
+##### [Comment](class-Comment)
 
-##### [Config_File](classes/Config_File)
+##### [Config_File](class-Config_File)
 
-##### [Controller](classes/Controller)
+##### [Controller](class-Controller)
 
-##### [Curl](classes/Curl)
+##### [Curl](class-Curl)
 
-##### [Database](classes/Database)
+##### [Database](class-Database)
 
-##### [dbconn](classes/dbconn)
+##### [dbconn](class-dbconn)
 
-##### [Dreamjournal](classes/Dreamjournal)
+##### [Dreamjournal](class-Dreamjournal)
 
-##### [Error_Handler](classes/Error_Handler)
+##### [Error_Handler](class-Error_Handler)
 
-##### [Events](classes/Events)
+##### [Events](class-Events)
 
-##### [Forum](classes/Forum)
+##### [Forum](class-Forum)
 
-##### [Forum](classes/Forum)
+##### [Forum](class-Forum)
 
-##### [Fretsonzorg](classes/Fretsonzorg)
+##### [Fretsonzorg](class-Fretsonzorg)
 
-##### [FunctionCollection](classes/FunctionCollection)
+##### [FunctionCollection](class-FunctionCollection)
 
-##### [Gallery](classes/Gallery)
+##### [Gallery](class-Gallery)
 
-##### [GNSimu](classes/GNSimu)
+##### [GNSimu](class-GNSimu)
 
-##### [Go](classes/Go)
+##### [Go](class-Go)
 
-##### [Go](classes/Go)
+##### [Go](class-Go)
 
-##### [GoogleMapsApi](classes/GoogleMapsApi)
+##### [GoogleMapsApi](class-GoogleMapsApi)
 
-##### [imap](classes/imap)
+##### [imap](class-imap)
 
-##### [ImapStatic](classes/ImapStatic)
+##### [ImapStatic](class-ImapStatic)
 
-##### [Imdb](classes/Imdb)
+##### [Imdb](class-Imdb)
 
-##### [InfoRes](classes/InfoRes)
+##### [InfoRes](class-InfoRes)
 
-##### [Ip](classes/Ip)
+##### [Ip](class-Ip)
 
-##### [Join](classes/Join)
+##### [Join](class-Join)
 
-##### [Join](classes/Join)
+##### [Join](class-Join)
 
-##### [Joins](classes/Joins)
+##### [Joins](class-Joins)
 
-##### [Joke](classes/Joke)
+##### [Joke](class-Joke)
 
-##### [Line](classes/Line)
+##### [Line](class-Line)
 
-##### [Manager](classes/Manager)
+##### [Manager](class-Manager)
 
-##### [Messagesystem](classes/Messagesystem)
+##### [Messagesystem](class-Messagesystem)
 
-##### [Messagesystem](classes/Messagesystem)
+##### [Messagesystem](class-Messagesystem)
 
-##### [mobilezChat](classes/mobilezChat)
+##### [mobilezChat](class-mobilezChat)
 
-##### [mobilezSetup](classes/mobilezSetup)
+##### [mobilezSetup](class-mobilezSetup)
 
-##### [Model](classes/Model)
+##### [Model](class-Model)
 
-##### [Notification](classes/Notification)
+##### [Notification](class-Notification)
 
-##### [OCR](classes/OCR)
+##### [OCR](class-OCR)
 
-##### [Package](classes/Package)
+##### [Package](class-Package)
 
-##### [Part](classes/Part)
+##### [Part](class-Part)
 
-##### [Peter](classes/Peter)
+##### [Peter](class-Peter)
 
-##### [peter](classes/peter)
+##### [peter](class-peter)
 
-##### [Pimp](classes/Pimp)
+##### [Pimp](class-Pimp)
 
-##### [Player](classes/Player)
+##### [Player](class-Player)
 
-##### [Poke](classes/Poke)
+##### [Poke](class-Poke)
 
-##### [Polls](classes/Polls)
+##### [Polls](class-Polls)
 
-##### [Post](classes/Post)
+##### [Post](class-Post)
 
-##### [Profile](classes/Profile)
+##### [Profile](class-Profile)
 
-##### [Quit](classes/Quit)
+##### [Quit](class-Quit)
 
-##### [Quotes](classes/Quotes)
+##### [Quotes](class-Quotes)
 
-##### [Quotes](classes/Quotes)
+##### [Quotes](class-Quotes)
 
-##### [ReCaptcha](classes/ReCaptcha)
+##### [ReCaptcha](class-ReCaptcha)
 
-##### [RequestParameters](classes/RequestParameters)
+##### [RequestParameters](class-RequestParameters)
 
-##### [Response](classes/Response)
+##### [Response](class-Response)
 
-##### [Restart](classes/Restart)
+##### [Restart](class-Restart)
 
-##### [Rezepte](classes/Rezepte)
+##### [Rezepte](class-Rezepte)
 
-##### [Rule](classes/Rule)
+##### [Rule](class-Rule)
 
-##### [Say](classes/Say)
+##### [Say](class-Say)
 
-##### [send](classes/send)
+##### [send](class-send)
 
-##### [Seti](classes/Seti)
+##### [Seti](class-Seti)
 
-##### [setiathome](classes/setiathome)
+##### [setiathome](class-setiathome)
 
-##### [SetiStats](classes/SetiStats)
+##### [SetiStats](class-SetiStats)
 
-##### [Sitemap](classes/Sitemap)
+##### [Sitemap](class-Sitemap)
 
-##### [Sitemap](classes/Sitemap)
+##### [Sitemap](class-Sitemap)
 
-##### [Smarty](classes/Smarty)
+##### [Smarty](class-Smarty)
 
-##### [Socket](classes/Socket)
+##### [Socket](class-Socket)
 
-##### [Socket](classes/Socket)
+##### [Socket](class-Socket)
 
-##### [SocketPost](classes/SocketPost)
+##### [SocketPost](class-SocketPost)
 
-##### [Spaceweather](classes/Spaceweather)
+##### [Spaceweather](class-Spaceweather)
 
-##### [STL](classes/STL)
+##### [STL](class-STL)
 
-##### [stl](classes/stl)
+##### [stl](class-stl)
 
-##### [Telegram](classes/Telegram)
+##### [Telegram](class-Telegram)
 
-##### [Thread](classes/Thread)
+##### [Thread](class-Thread)
 
-##### [Timeout](classes/Timeout)
+##### [Timeout](class-Timeout)
 
-##### [Twitter](classes/Twitter)
+##### [Twitter](class-Twitter)
 
-##### [Twitter_OAuthConsumer](classes/Twitter_OAuthConsumer)
+##### [Twitter_OAuthConsumer](class-Twitter_OAuthConsumer)
 
-##### [Twitter_OAuthDataStore](classes/Twitter_OAuthDataStore)
+##### [Twitter_OAuthDataStore](class-Twitter_OAuthDataStore)
 
-##### [Twitter_OAuthException](classes/Twitter_OAuthException)
+##### [Twitter_OAuthException](class-Twitter_OAuthException)
 
-##### [Twitter_OAuthRequest](classes/Twitter_OAuthRequest)
+##### [Twitter_OAuthRequest](class-Twitter_OAuthRequest)
 
-##### [Twitter_OAuthServer](classes/Twitter_OAuthServer)
+##### [Twitter_OAuthServer](class-Twitter_OAuthServer)
 
-##### [Twitter_OAuthSignatureMethod](classes/Twitter_OAuthSignatureMethod)
+##### [Twitter_OAuthSignatureMethod](class-Twitter_OAuthSignatureMethod)
 
-##### [Twitter_OAuthSignatureMethod_HMAC_SHA1](classes/Twitter_OAuthSignatureMethod_HMAC_SHA1)
+##### [Twitter_OAuthSignatureMethod_HMAC_SHA1](class-Twitter_OAuthSignatureMethod_HMAC_SHA1)
 
-##### [Twitter_OAuthSignatureMethod_PLAINTEXT](classes/Twitter_OAuthSignatureMethod_PLAINTEXT)
+##### [Twitter_OAuthSignatureMethod_PLAINTEXT](class-Twitter_OAuthSignatureMethod_PLAINTEXT)
 
-##### [Twitter_OAuthSignatureMethod_RSA_SHA1](classes/Twitter_OAuthSignatureMethod_RSA_SHA1)
+##### [Twitter_OAuthSignatureMethod_RSA_SHA1](class-Twitter_OAuthSignatureMethod_RSA_SHA1)
 
-##### [Twitter_OAuthToken](classes/Twitter_OAuthToken)
+##### [Twitter_OAuthToken](class-Twitter_OAuthToken)
 
-##### [Twitter_OAuthUtil](classes/Twitter_OAuthUtil)
+##### [Twitter_OAuthUtil](class-Twitter_OAuthUtil)
 
-##### [TwitterException](classes/TwitterException)
+##### [TwitterException](class-TwitterException)
 
-##### [UpcomingEvent](classes/UpcomingEvent)
+##### [UpcomingEvent](class-UpcomingEvent)
 
-##### [UserManagement](classes/UserManagement)
+##### [UserManagement](class-UserManagement)
 
-##### [UserStatistics](classes/UserStatistics)
+##### [UserStatistics](class-UserStatistics)
 
-##### [usersystem](classes/usersystem)
+##### [usersystem](class-usersystem)
 
-##### [VereinMailer](classes/VereinMailer)
+##### [VereinMailer](class-VereinMailer)
 
-##### [Weather](classes/Weather)
+##### [Weather](class-Weather)
 
-##### [Webchat](classes/Webchat)
+##### [Webchat](class-Webchat)
 
-##### [Webchats](classes/Webchats)
+##### [Webchats](class-Webchats)
 
-##### [Wetten](classes/Wetten)
+##### [Wetten](class-Wetten)
 
-##### [wetten](classes/wetten)
+##### [wetten](class-wetten)
 
-##### [Zchat](classes/Zchat)
+##### [Zchat](class-Zchat)
 
-##### [ZorgSmarty](classes/ZorgSmarty)
+##### [ZorgSmarty](class-ZorgSmarty)
 
-##### [ZorgSmarty_Compiler](classes/ZorgSmarty_Compiler)
+##### [ZorgSmarty_Compiler](class-ZorgSmarty_Compiler)
 
-##### [ZorgStatistics](classes/ZorgStatistics)
+##### [ZorgStatistics](class-ZorgStatistics)
 
 
 

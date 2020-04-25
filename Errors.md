@@ -1,128 +1,128 @@
 **Navigation**
-* [addle.php](#addlephp)
-* [controller/sitemap.controller.php](#controllersitemapcontrollerphp)
-* [images/stats.php](#imagesstatsphp)
-* [includes/activities.inc.php](#includesactivitiesincphp)
-* [includes/addle.inc.php](#includesaddleincphp)
-* [includes/anficker.inc.php](#includesanfickerincphp)
-* [includes/apod.inc.php](#includesapodincphp)
-* [includes/comments.fnc.php](#includescommentsfncphp)
-* [includes/events.inc.php](#includeseventsincphp)
-* [includes/forum.inc.php](#includesforumincphp)
-* [includes/gallery.inc.php](#includesgalleryincphp)
-* [includes/go_game.inc.php](#includesgo_gameincphp)
-* [includes/messagesystem.inc.php](#includesmessagesystemincphp)
-* [includes/mobilez/chat.inc.php](#includesmobilezchatincphp)
-* [includes/notifications.inc.php](#includesnotificationsincphp)
-* [includes/peter.inc.php](#includespeterincphp)
-* [includes/poll.inc.php](#includespollincphp)
-* [includes/smarty.fnc.php](#includessmartyfncphp)
-* [includes/smarty.inc.php](#includessmartyincphp)
-* [includes/stats.inc.php](#includesstatsincphp)
-* [includes/sunrise.inc.php](#includessunriseincphp)
-* [includes/telegrambot.inc.php](#includestelegrambotincphp)
-* [includes/usersystem.inc.php](#includesusersystemincphp)
-* [includes/util.inc.php](#includesutilincphp)
-* [smartylib/plugins/block.textformat.php](#smartylibpluginsblocktextformatphp)
-* [smartylib/plugins/compiler.assign.php](#smartylibpluginscompilerassignphp)
-* [smartylib/plugins/function.assign_debug_info.php](#smartylibpluginsfunctionassign_debug_infophp)
-* [smartylib/plugins/function.config_load.php](#smartylibpluginsfunctionconfig_loadphp)
-* [smartylib/plugins/function.counter.php](#smartylibpluginsfunctioncounterphp)
-* [smartylib/plugins/function.cycle.php](#smartylibpluginsfunctioncyclephp)
-* [smartylib/plugins/function.debug.php](#smartylibpluginsfunctiondebugphp)
-* [smartylib/plugins/function.eval.php](#smartylibpluginsfunctionevalphp)
-* [smartylib/plugins/function.fetch.php](#smartylibpluginsfunctionfetchphp)
-* [smartylib/plugins/function.html_checkboxes.php](#smartylibpluginsfunctionhtml_checkboxesphp)
-* [smartylib/plugins/function.html_image.php](#smartylibpluginsfunctionhtml_imagephp)
-* [smartylib/plugins/function.html_options.php](#smartylibpluginsfunctionhtml_optionsphp)
-* [smartylib/plugins/function.html_radios.php](#smartylibpluginsfunctionhtml_radiosphp)
-* [smartylib/plugins/function.html_select_date.php](#smartylibpluginsfunctionhtml_select_datephp)
-* [smartylib/plugins/function.html_table.php](#smartylibpluginsfunctionhtml_tablephp)
-* [smartylib/plugins/function.mailto.php](#smartylibpluginsfunctionmailtophp)
-* [smartylib/plugins/function.math.php](#smartylibpluginsfunctionmathphp)
-* [smartylib/plugins/function.popup.php](#smartylibpluginsfunctionpopupphp)
-* [smartylib/plugins/function.popup_init.php](#smartylibpluginsfunctionpopup_initphp)
-* [smartylib/plugins/modifier.capitalize.php](#smartylibpluginsmodifiercapitalizephp)
-* [smartylib/plugins/modifier.cat.php](#smartylibpluginsmodifiercatphp)
-* [smartylib/plugins/modifier.count_characters.php](#smartylibpluginsmodifiercount_charactersphp)
-* [smartylib/plugins/modifier.count_paragraphs.php](#smartylibpluginsmodifiercount_paragraphsphp)
-* [smartylib/plugins/modifier.count_sentences.php](#smartylibpluginsmodifiercount_sentencesphp)
-* [smartylib/plugins/modifier.count_words.php](#smartylibpluginsmodifiercount_wordsphp)
-* [smartylib/plugins/modifier.date_format.php](#smartylibpluginsmodifierdate_formatphp)
-* [smartylib/plugins/modifier.debug_print_var.php](#smartylibpluginsmodifierdebug_print_varphp)
-* [smartylib/plugins/modifier.default.php](#smartylibpluginsmodifierdefaultphp)
-* [smartylib/plugins/modifier.escape.php](#smartylibpluginsmodifierescapephp)
-* [smartylib/plugins/modifier.indent.php](#smartylibpluginsmodifierindentphp)
-* [smartylib/plugins/modifier.lower.php](#smartylibpluginsmodifierlowerphp)
-* [smartylib/plugins/modifier.nl2br.php](#smartylibpluginsmodifiernl2brphp)
-* [smartylib/plugins/modifier.regex_replace.php](#smartylibpluginsmodifierregex_replacephp)
-* [smartylib/plugins/modifier.replace.php](#smartylibpluginsmodifierreplacephp)
-* [smartylib/plugins/modifier.spacify.php](#smartylibpluginsmodifierspacifyphp)
-* [smartylib/plugins/modifier.string_format.php](#smartylibpluginsmodifierstring_formatphp)
-* [smartylib/plugins/modifier.strip.php](#smartylibpluginsmodifierstripphp)
-* [smartylib/plugins/modifier.strip_tags.php](#smartylibpluginsmodifierstrip_tagsphp)
-* [smartylib/plugins/modifier.truncate.php](#smartylibpluginsmodifiertruncatephp)
-* [smartylib/plugins/modifier.upper.php](#smartylibpluginsmodifierupperphp)
-* [smartylib/plugins/modifier.wordwrap.php](#smartylibpluginsmodifierwordwrapphp)
-* [smartylib/plugins/outputfilter.trimwhitespace.php](#smartylibpluginsoutputfiltertrimwhitespacephp)
-* [smartylib/plugins/shared.escape_special_chars.php](#smartylibpluginssharedescape_special_charsphp)
-* [smartylib/plugins/shared.make_timestamp.php](#smartylibpluginssharedmake_timestampphp)
-* [smartylib/Smarty.class.php](#smartylibSmartyclassphp)
+* [www/addle.php](#wwwaddlephp)
+* [www/controller/sitemap.controller.php](#wwwcontrollersitemapcontrollerphp)
+* [www/images/stats.php](#wwwimagesstatsphp)
+* [www/includes/activities.inc.php](#wwwincludesactivitiesincphp)
+* [www/includes/addle.inc.php](#wwwincludesaddleincphp)
+* [www/includes/anficker.inc.php](#wwwincludesanfickerincphp)
+* [www/includes/apod.inc.php](#wwwincludesapodincphp)
+* [www/includes/comments.fnc.php](#wwwincludescommentsfncphp)
+* [www/includes/events.inc.php](#wwwincludeseventsincphp)
+* [www/includes/forum.inc.php](#wwwincludesforumincphp)
+* [www/includes/gallery.inc.php](#wwwincludesgalleryincphp)
+* [www/includes/go_game.inc.php](#wwwincludesgo_gameincphp)
+* [www/includes/messagesystem.inc.php](#wwwincludesmessagesystemincphp)
+* [www/includes/mobilez/chat.inc.php](#wwwincludesmobilezchatincphp)
+* [www/includes/notifications.inc.php](#wwwincludesnotificationsincphp)
+* [www/includes/peter.inc.php](#wwwincludespeterincphp)
+* [www/includes/poll.inc.php](#wwwincludespollincphp)
+* [www/includes/smarty.fnc.php](#wwwincludessmartyfncphp)
+* [www/includes/smarty.inc.php](#wwwincludessmartyincphp)
+* [www/includes/stats.inc.php](#wwwincludesstatsincphp)
+* [www/includes/sunrise.inc.php](#wwwincludessunriseincphp)
+* [www/includes/telegrambot.inc.php](#wwwincludestelegrambotincphp)
+* [www/includes/usersystem.inc.php](#wwwincludesusersystemincphp)
+* [www/includes/util.inc.php](#wwwincludesutilincphp)
+* [www/smartylib/plugins/block.textformat.php](#wwwsmartylibpluginsblocktextformatphp)
+* [www/smartylib/plugins/compiler.assign.php](#wwwsmartylibpluginscompilerassignphp)
+* [www/smartylib/plugins/function.assign_debug_info.php](#wwwsmartylibpluginsfunctionassign_debug_infophp)
+* [www/smartylib/plugins/function.config_load.php](#wwwsmartylibpluginsfunctionconfig_loadphp)
+* [www/smartylib/plugins/function.counter.php](#wwwsmartylibpluginsfunctioncounterphp)
+* [www/smartylib/plugins/function.cycle.php](#wwwsmartylibpluginsfunctioncyclephp)
+* [www/smartylib/plugins/function.debug.php](#wwwsmartylibpluginsfunctiondebugphp)
+* [www/smartylib/plugins/function.eval.php](#wwwsmartylibpluginsfunctionevalphp)
+* [www/smartylib/plugins/function.fetch.php](#wwwsmartylibpluginsfunctionfetchphp)
+* [www/smartylib/plugins/function.html_checkboxes.php](#wwwsmartylibpluginsfunctionhtml_checkboxesphp)
+* [www/smartylib/plugins/function.html_image.php](#wwwsmartylibpluginsfunctionhtml_imagephp)
+* [www/smartylib/plugins/function.html_options.php](#wwwsmartylibpluginsfunctionhtml_optionsphp)
+* [www/smartylib/plugins/function.html_radios.php](#wwwsmartylibpluginsfunctionhtml_radiosphp)
+* [www/smartylib/plugins/function.html_select_date.php](#wwwsmartylibpluginsfunctionhtml_select_datephp)
+* [www/smartylib/plugins/function.html_table.php](#wwwsmartylibpluginsfunctionhtml_tablephp)
+* [www/smartylib/plugins/function.mailto.php](#wwwsmartylibpluginsfunctionmailtophp)
+* [www/smartylib/plugins/function.math.php](#wwwsmartylibpluginsfunctionmathphp)
+* [www/smartylib/plugins/function.popup.php](#wwwsmartylibpluginsfunctionpopupphp)
+* [www/smartylib/plugins/function.popup_init.php](#wwwsmartylibpluginsfunctionpopup_initphp)
+* [www/smartylib/plugins/modifier.capitalize.php](#wwwsmartylibpluginsmodifiercapitalizephp)
+* [www/smartylib/plugins/modifier.cat.php](#wwwsmartylibpluginsmodifiercatphp)
+* [www/smartylib/plugins/modifier.count_characters.php](#wwwsmartylibpluginsmodifiercount_charactersphp)
+* [www/smartylib/plugins/modifier.count_paragraphs.php](#wwwsmartylibpluginsmodifiercount_paragraphsphp)
+* [www/smartylib/plugins/modifier.count_sentences.php](#wwwsmartylibpluginsmodifiercount_sentencesphp)
+* [www/smartylib/plugins/modifier.count_words.php](#wwwsmartylibpluginsmodifiercount_wordsphp)
+* [www/smartylib/plugins/modifier.date_format.php](#wwwsmartylibpluginsmodifierdate_formatphp)
+* [www/smartylib/plugins/modifier.debug_print_var.php](#wwwsmartylibpluginsmodifierdebug_print_varphp)
+* [www/smartylib/plugins/modifier.default.php](#wwwsmartylibpluginsmodifierdefaultphp)
+* [www/smartylib/plugins/modifier.escape.php](#wwwsmartylibpluginsmodifierescapephp)
+* [www/smartylib/plugins/modifier.indent.php](#wwwsmartylibpluginsmodifierindentphp)
+* [www/smartylib/plugins/modifier.lower.php](#wwwsmartylibpluginsmodifierlowerphp)
+* [www/smartylib/plugins/modifier.nl2br.php](#wwwsmartylibpluginsmodifiernl2brphp)
+* [www/smartylib/plugins/modifier.regex_replace.php](#wwwsmartylibpluginsmodifierregex_replacephp)
+* [www/smartylib/plugins/modifier.replace.php](#wwwsmartylibpluginsmodifierreplacephp)
+* [www/smartylib/plugins/modifier.spacify.php](#wwwsmartylibpluginsmodifierspacifyphp)
+* [www/smartylib/plugins/modifier.string_format.php](#wwwsmartylibpluginsmodifierstring_formatphp)
+* [www/smartylib/plugins/modifier.strip.php](#wwwsmartylibpluginsmodifierstripphp)
+* [www/smartylib/plugins/modifier.strip_tags.php](#wwwsmartylibpluginsmodifierstrip_tagsphp)
+* [www/smartylib/plugins/modifier.truncate.php](#wwwsmartylibpluginsmodifiertruncatephp)
+* [www/smartylib/plugins/modifier.upper.php](#wwwsmartylibpluginsmodifierupperphp)
+* [www/smartylib/plugins/modifier.wordwrap.php](#wwwsmartylibpluginsmodifierwordwrapphp)
+* [www/smartylib/plugins/outputfilter.trimwhitespace.php](#wwwsmartylibpluginsoutputfiltertrimwhitespacephp)
+* [www/smartylib/plugins/shared.escape_special_chars.php](#wwwsmartylibpluginssharedescape_special_charsphp)
+* [www/smartylib/plugins/shared.make_timestamp.php](#wwwsmartylibpluginssharedmake_timestampphp)
+* [www/smartylib/Smarty.class.php](#wwwsmartylibSmartyclassphp)
 
 
-## addle.php
+## [www/addle.php](file-addle.php)
 
 1 Compilation errors
 
 - ERROR (line 0): Tag &quot;see&quot; with body &quot;@see config.inc.php&quot; has error &quot;\config.inc.php&quot; is not a valid Fqsen.
-## controller/sitemap.controller.php
+## [www/controller/sitemap.controller.php](file-sitemap.controller.php)
 
 2 Compilation errors
 
 - ERROR (line 0): Tag &quot;see&quot; with body &quot;@see /templates/layout/partials/sitemap/url.tpl&quot; has error &quot;\MVC\Controller\/templates/layout/partials/sitemap/url.tpl&quot; is not a valid Fqsen.
 - ERROR (line 0): Tag &quot;see&quot; with body &quot;@see /templates/layout/pages/sitemap.tpl&quot; has error &quot;\MVC\Controller\/templates/layout/pages/sitemap.tpl&quot; is not a valid Fqsen.
-## images/stats.php
+## [www/images/stats.php](file-stats.php)
 
 1 Compilation errors
 
 - ERROR (line 0): Tag &quot;see&quot; with body &quot;@see graph.inc.php&quot; has error &quot;\graph.inc.php&quot; is not a valid Fqsen.
-## includes/activities.inc.php
+## [www/includes/activities.inc.php](file-activities.inc.php)
 
 2 Compilation errors
 
 - ERROR (line 0): Tag &quot;see&quot; with body &quot;@see Activities::checkAllowActivities(), Telegram::send::message()&quot; has error &quot;\Activities::checkAllowActivities(),&quot; is not a valid Fqsen.
 - ERROR (line 0): Tag &quot;see&quot; with body &quot;@see delete-activity.php&quot; has error &quot;\delete-activity.php&quot; is not a valid Fqsen.
-## includes/addle.inc.php
+## [www/includes/addle.inc.php](file-addle.inc.php)
 
 2 Compilation errors
 
 - ERROR (line 0): Tag &quot;see&quot; with body &quot;@see config.inc.php&quot; has error &quot;\config.inc.php&quot; is not a valid Fqsen.
 - ERROR (line 0): Tag &quot;see&quot; with body &quot;@see ADDLE_BASE_POINTS, ADDLE_MAX_POINTS_TRANSFERABLE&quot; has error &quot;\ADDLE_BASE_POINTS,&quot; is not a valid Fqsen.
-## includes/anficker.inc.php
+## [www/includes/anficker.inc.php](file-anficker.inc.php)
 
 2 Compilation errors
 
 - ERROR (line 0): Tag &quot;see&quot; with body &quot;@see Anficker::logAnfick(), Anficker::getId()&quot; has error &quot;\Anficker::logAnfick(),&quot; is not a valid Fqsen.
 - ERROR (line 0): Tag &quot;see&quot; with body &quot;@see Anficker::logAnfick(), Anficker::anfickenMit()&quot; has error &quot;\Anficker::logAnfick(),&quot; is not a valid Fqsen.
-## includes/apod.inc.php
+## [www/includes/apod.inc.php](file-apod.inc.php)
 
 2 Compilation errors
 
 - ERROR (line 0): Tag &quot;see&quot; with body &quot;@see APOD_API, APOD_TEMP_IMGPATH, APOD_GALLERY_ID, $MAX_PIC_SIZE&quot; has error &quot;\APOD_API,&quot; is not a valid Fqsen.
 - ERROR (line 0): Tag &quot;see&quot; with body &quot;@see cURLfetchJSON(), createPic(), getYoutubeVideoThumbnail(), getVimeoVideoThumbnail(), Comment::post()&quot; has error &quot;\cURLfetchJSON(),&quot; is not a valid Fqsen.
-## includes/comments.fnc.php
+## [www/includes/comments.fnc.php](file-comments.fnc.php)
 
 1 Compilation errors
 
 - ERROR (line 0): Tag &quot;see&quot; with body &quot;@see Forum::colorfade(), $color&quot; has error &quot;\Forum::colorfade(),&quot; is not a valid Fqsen.
-## includes/events.inc.php
+## [www/includes/events.inc.php](file-events.inc.php)
 
 3 Compilation errors
 
 - ERROR (line 0): Tag &quot;see&quot; with body &quot;@see /includes/smarty.fnc.php&quot; has error &quot;\/includes/smarty.fnc.php&quot; is not a valid Fqsen.
 - ERROR (line 0): Tag &quot;see&quot; with body &quot;@see index.php&quot; has error &quot;\index.php&quot; is not a valid Fqsen.
 - ERROR (line 0): Tag &quot;see&quot; with body &quot;@see Telegram::send::event()&quot; has error &quot;\Telegram::send::event()&quot; is not a valid Fqsen.
-## includes/forum.inc.php
+## [www/includes/forum.inc.php](file-forum.inc.php)
 
 11 Compilation errors
 
@@ -137,7 +137,7 @@
 - ERROR (line 0): Tag &quot;see&quot; with body &quot;@see commentform.tpl&quot; has error &quot;\commentform.tpl&quot; is not a valid Fqsen.
 - ERROR (line 0): Tag &quot;see&quot; with body &quot;@see Thread::hasRights(), Thread::setLastSeen()&quot; has error &quot;\Thread::hasRights(),&quot; is not a valid Fqsen.
 - ERROR (line 0): Tag &quot;uses&quot; with body &quot;@uses $_GET[&#039;parent_id&#039;] directly&quot; has error &quot;\$_GET[&#039;parent_id&#039;]&quot; is not a valid Fqsen.
-## includes/gallery.inc.php
+## [www/includes/gallery.inc.php](file-gallery.inc.php)
 
 6 Compilation errors
 
@@ -147,29 +147,29 @@
 - ERROR (line 0): Tag &quot;see&quot; with body &quot;@see Telegram::send::photo()&quot; has error &quot;\Telegram::send::photo()&quot; is not a valid Fqsen.
 - ERROR (line 0): Tag &quot;see&quot; with body &quot;@see imgsrcThum(), imgName(), getNumVotes()&quot; has error &quot;\imgsrcThum(),&quot; is not a valid Fqsen.
 - ERROR (line 0): Tag &quot;see&quot; with body &quot;@see text_width(), remove_html()&quot; has error &quot;\text_width(),&quot; is not a valid Fqsen.
-## includes/go_game.inc.php
+## [www/includes/go_game.inc.php](file-go_game.inc.php)
 
 3 Compilation errors
 
 - ERROR (line 0): Tag &quot;see&quot; with body &quot;@see LINKRADIUS, FIELDSIZE, LINEWIDTH&quot; has error &quot;\LINKRADIUS,&quot; is not a valid Fqsen.
 - ERROR (line 0): Tag &quot;return&quot; with body &quot;@return ...&quot; has error &quot;\...&quot; is not a valid Fqsen.
 - ERROR (line 0): Tag &quot;return&quot; with body &quot;@return ...&quot; has error &quot;\...&quot; is not a valid Fqsen.
-## includes/messagesystem.inc.php
+## [www/includes/messagesystem.inc.php](file-messagesystem.inc.php)
 
 1 Compilation errors
 
 - ERROR (line 0): Tag &quot;see&quot; with body &quot;@see BARBARA_HARRIS, Messagesystem::sendMessage()&quot; has error &quot;\BARBARA_HARRIS,&quot; is not a valid Fqsen.
-## includes/mobilez/chat.inc.php
+## [www/includes/mobilez/chat.inc.php](file-chat.inc.php)
 
 1 Compilation errors
 
 - ERROR (line 0): Tag &quot;see&quot; with body &quot;@see googleapis.inc.php, GOOGLE_API_KEY&quot; has error &quot;\googleapis.inc.php,&quot; is not a valid Fqsen.
-## includes/notifications.inc.php
+## [www/includes/notifications.inc.php](file-notifications.inc.php)
 
 1 Compilation errors
 
 - ERROR (line 0): Tag &quot;see&quot; with body &quot;@see usersystem::$default_notifications, usersystem::$notifications&quot; has error &quot;\usersystem::$default_notifications,&quot; is not a valid Fqsen.
-## includes/peter.inc.php
+## [www/includes/peter.inc.php](file-peter.inc.php)
 
 4 Compilation errors
 
@@ -177,17 +177,17 @@
 - ERROR (line 0): Tag &quot;param&quot; with body &quot;@param (karte|aus) $make&quot; has error &quot;\aus)&quot; is not a valid Fqsen.
 - ERROR (line 0): Tag &quot;param&quot; with body &quot;@param (karte|aus) $make&quot; has error &quot;\aus)&quot; is not a valid Fqsen.
 - ERROR (line 0): Tag &quot;param&quot; with body &quot;@param (1|2) $mode&quot; has error &quot;\1&quot; is not a valid Fqsen.
-## includes/poll.inc.php
+## [www/includes/poll.inc.php](file-poll.inc.php)
 
 1 Compilation errors
 
 - ERROR (line 0): Tag &quot;see&quot; with body &quot;@see templates/layout/partials/polls/poll.tpl&quot; has error &quot;\templates/layout/partials/polls/poll.tpl&quot; is not a valid Fqsen.
-## includes/smarty.fnc.php
+## [www/includes/smarty.fnc.php](file-smarty.fnc.php)
 
 1 Compilation errors
 
 - ERROR (line 0): Tag &quot;see&quot; with body &quot;@see USER_MEMBER, smarty_menubar()&quot; has error &quot;\USER_MEMBER,&quot; is not a valid Fqsen.
-## includes/smarty.inc.php
+## [www/includes/smarty.inc.php](file-smarty.inc.php)
 
 5 Compilation errors
 
@@ -197,7 +197,7 @@
 TODO &lt;biko&gt; deaktiviert bis ein besserer syntax checker gebaut ist&quot; has error &quot;\tpleditor.php&quot; is not a valid Fqsen.
 - ERROR (line 0): Tag &quot;see&quot; with body &quot;@see config.inc.php, SMARTY_TEMPLATES_HTML, SMARTY_COMPILE, SMARTY_CACHE, SMARTY_TRUSTED_DIRS, SMARTY_TEMPLATES_HTML&quot; has error &quot;\config.inc.php,&quot; is not a valid Fqsen.
 - ERROR (line 0): Tag &quot;var&quot; with body &quot;@var string-array&quot; has error &quot;\string-array&quot; is not a valid Fqsen.
-## includes/stats.inc.php
+## [www/includes/stats.inc.php](file-stats.inc.php)
 
 4 Compilation errors
 
@@ -205,7 +205,7 @@ TODO &lt;biko&gt; deaktiviert bis ein besserer syntax checker gebaut ist&quot; h
 - ERROR (line 0): Tag &quot;see&quot; with body &quot;@see usersystem::&quot; has error &quot;\usersystem::&quot; is not a valid Fqsen.
 - ERROR (line 0): Tag &quot;see&quot; with body &quot;@see forum.inc.php&quot; has error &quot;\forum.inc.php&quot; is not a valid Fqsen.
 - ERROR (line 0): Tag &quot;see&quot; with body &quot;@see forum.inc.php&quot; has error &quot;\forum.inc.php&quot; is not a valid Fqsen.
-## includes/sunrise.inc.php
+## [www/includes/sunrise.inc.php](file-sunrise.inc.php)
 
 5 Compilation errors
 
@@ -214,12 +214,12 @@ TODO &lt;biko&gt; deaktiviert bis ein besserer syntax checker gebaut ist&quot; h
 - ERROR (line 0): Tag &quot;version&quot; with body &quot;@version $Id: sunrise.inc.php 208 2004-05-08 17:12:27Z bb $&quot; has error 
 - ERROR (line 0): Tag &quot;see&quot; with body &quot;@see $lat, $lon&quot; has error &quot;\$lat,&quot; is not a valid Fqsen.
 - ERROR (line 0): Tag &quot;see&quot; with body &quot;@see $year, $month, $mday&quot; has error &quot;\$year,&quot; is not a valid Fqsen.
-## includes/telegrambot.inc.php
+## [www/includes/telegrambot.inc.php](file-telegrambot.inc.php)
 
 1 Compilation errors
 
 - ERROR (line 0): Tag &quot;see&quot; with body &quot;@see $botconfigs&quot; has error &quot;\$botconfigs&quot; is not a valid Fqsen.
-## includes/usersystem.inc.php
+## [www/includes/usersystem.inc.php](file-usersystem.inc.php)
 
 15 Compilation errors
 
@@ -238,7 +238,7 @@ TODO &lt;biko&gt; deaktiviert bis ein besserer syntax checker gebaut ist&quot; h
 - ERROR (line 0): Tag &quot;see&quot; with body &quot;@see check_email(), $_geaechtet&quot; has error &quot;\check_email(),&quot; is not a valid Fqsen.
 - ERROR (line 0): Tag &quot;see&quot; with body &quot;@see $_geaechtet&quot; has error &quot;\$_geaechtet&quot; is not a valid Fqsen.
 - ERROR (line 0): Tag &quot;see&quot; with body &quot;@see /actions/profil.php&quot; has error &quot;\/actions/profil.php&quot; is not a valid Fqsen.
-## includes/util.inc.php
+## [www/includes/util.inc.php](file-util.inc.php)
 
 6 Compilation errors
 
@@ -248,233 +248,233 @@ TODO &lt;biko&gt; deaktiviert bis ein besserer syntax checker gebaut ist&quot; h
 - ERROR (line 0): Tag &quot;see&quot; with body &quot;@see changeQueryString(), glue_url()&quot; has error &quot;\changeQueryString(),&quot; is not a valid Fqsen.
 - ERROR (line 0): Tag &quot;see&quot; with body &quot;@see comment_new.php, comment_edit.php&quot; has error &quot;\comment_new.php,&quot; is not a valid Fqsen.
 - ERROR (line 0): Tag &quot;see&quot; with body &quot;@see Comment:post()&quot; has error &quot;\Comment:post()&quot; is not a valid Fqsen.
-## smartylib/plugins/block.textformat.php
+## [www/smartylib/plugins/block.textformat.php](file-block.textformat.php)
 
 1 Compilation errors
 
 - ERROR (line 0): Tag &quot;author&quot; with body &quot;@author Monte Ohrt &lt;monte at ohrt dot com&gt;&quot; has error The author tag does not have a valid e-mail address
-## smartylib/plugins/compiler.assign.php
+## [www/smartylib/plugins/compiler.assign.php](file-compiler.assign.php)
 
 2 Compilation errors
 
 - ERROR (line 0): Tag &quot;author&quot; with body &quot;@author Monte Ohrt &lt;monte at ohrt dot com&gt; (initial author)&quot; has error 
 - ERROR (line 0): Tag &quot;author&quot; with body &quot;@author messju mohr &lt;messju at lammfellpuschen dot de&gt; (conversion to compiler function)&quot; has error 
-## smartylib/plugins/function.assign_debug_info.php
+## [www/smartylib/plugins/function.assign_debug_info.php](file-function.assign_debug_info.php)
 
 1 Compilation errors
 
 - ERROR (line 0): Tag &quot;author&quot; with body &quot;@author Monte Ohrt &lt;monte at ohrt dot com&gt;&quot; has error The author tag does not have a valid e-mail address
-## smartylib/plugins/function.config_load.php
+## [www/smartylib/plugins/function.config_load.php](file-function.config_load.php)
 
 2 Compilation errors
 
 - ERROR (line 0): Tag &quot;author&quot; with body &quot;@author Monte Ohrt &lt;monte at ohrt dot com&gt;&quot; has error The author tag does not have a valid e-mail address
 - ERROR (line 0): Tag &quot;author&quot; with body &quot;@author messju mohr &lt;messju at lammfellpuschen dot de&gt; (added use of resources)&quot; has error 
-## smartylib/plugins/function.counter.php
+## [www/smartylib/plugins/function.counter.php](file-function.counter.php)
 
 1 Compilation errors
 
 - ERROR (line 0): Tag &quot;author&quot; with body &quot;@author Monte Ohrt &lt;monte at ohrt dot com&gt;&quot; has error The author tag does not have a valid e-mail address
-## smartylib/plugins/function.cycle.php
+## [www/smartylib/plugins/function.cycle.php](file-function.cycle.php)
 
 1 Compilation errors
 
 - ERROR (line 0): Tag &quot;author&quot; with body &quot;@author Monte Ohrt &lt;monte at ohrt dot com&gt;&quot; has error The author tag does not have a valid e-mail address
-## smartylib/plugins/function.debug.php
+## [www/smartylib/plugins/function.debug.php](file-function.debug.php)
 
 1 Compilation errors
 
 - ERROR (line 0): Tag &quot;author&quot; with body &quot;@author Monte Ohrt &lt;monte at ohrt dot com&gt;&quot; has error The author tag does not have a valid e-mail address
-## smartylib/plugins/function.eval.php
+## [www/smartylib/plugins/function.eval.php](file-function.eval.php)
 
 1 Compilation errors
 
 - ERROR (line 0): Tag &quot;author&quot; with body &quot;@author Monte Ohrt &lt;monte at ohrt dot com&gt;&quot; has error The author tag does not have a valid e-mail address
-## smartylib/plugins/function.fetch.php
+## [www/smartylib/plugins/function.fetch.php](file-function.fetch.php)
 
 1 Compilation errors
 
 - ERROR (line 0): Tag &quot;author&quot; with body &quot;@author Monte Ohrt &lt;monte at ohrt dot com&gt;&quot; has error The author tag does not have a valid e-mail address
-## smartylib/plugins/function.html_checkboxes.php
+## [www/smartylib/plugins/function.html_checkboxes.php](file-function.html_checkboxes.php)
 
 1 Compilation errors
 
 - ERROR (line 0): Tag &quot;author&quot; with body &quot;@author credits to Monte Ohrt &lt;monte at ohrt dot com&gt;&quot; has error The author tag does not have a valid e-mail address
-## smartylib/plugins/function.html_image.php
+## [www/smartylib/plugins/function.html_image.php](file-function.html_image.php)
 
 2 Compilation errors
 
 - ERROR (line 0): Tag &quot;author&quot; with body &quot;@author Monte Ohrt &lt;monte at ohrt dot com&gt;&quot; has error The author tag does not have a valid e-mail address
 - ERROR (line 0): Tag &quot;author&quot; with body &quot;@author credits to Duda &lt;duda@big.hu&gt; - wrote first image function
           in repository, helped with lots of functionality&quot; has error 
-## smartylib/plugins/function.html_options.php
+## [www/smartylib/plugins/function.html_options.php](file-function.html_options.php)
 
 1 Compilation errors
 
 - ERROR (line 0): Tag &quot;author&quot; with body &quot;@author Monte Ohrt &lt;monte at ohrt dot com&gt;&quot; has error The author tag does not have a valid e-mail address
-## smartylib/plugins/function.html_radios.php
+## [www/smartylib/plugins/function.html_radios.php](file-function.html_radios.php)
 
 1 Compilation errors
 
 - ERROR (line 0): Tag &quot;author&quot; with body &quot;@author credits to Monte Ohrt &lt;monte at ohrt dot com&gt;&quot; has error The author tag does not have a valid e-mail address
-## smartylib/plugins/function.html_select_date.php
+## [www/smartylib/plugins/function.html_select_date.php](file-function.html_select_date.php)
 
 1 Compilation errors
 
 - ERROR (line 0): Tag &quot;author&quot; with body &quot;@author Monte Ohrt &lt;monte at ohrt dot com&gt;&quot; has error The author tag does not have a valid e-mail address
-## smartylib/plugins/function.html_table.php
+## [www/smartylib/plugins/function.html_table.php](file-function.html_table.php)
 
 3 Compilation errors
 
 - ERROR (line 0): Tag &quot;author&quot; with body &quot;@author Monte Ohrt &lt;monte at ohrt dot com&gt;&quot; has error The author tag does not have a valid e-mail address
 - ERROR (line 0): Tag &quot;author&quot; with body &quot;@author credit to Messju Mohr &lt;messju at lammfellpuschen dot de&gt;&quot; has error The author tag does not have a valid e-mail address
 - ERROR (line 0): Tag &quot;author&quot; with body &quot;@author credit to boots &lt;boots dot smarty at yahoo dot com&gt;&quot; has error The author tag does not have a valid e-mail address
-## smartylib/plugins/function.mailto.php
+## [www/smartylib/plugins/function.mailto.php](file-function.mailto.php)
 
 1 Compilation errors
 
 - ERROR (line 0): Tag &quot;author&quot; with body &quot;@author Monte Ohrt &lt;monte at ohrt dot com&gt;&quot; has error The author tag does not have a valid e-mail address
-## smartylib/plugins/function.math.php
+## [www/smartylib/plugins/function.math.php](file-function.math.php)
 
 1 Compilation errors
 
 - ERROR (line 0): Tag &quot;author&quot; with body &quot;@author Monte Ohrt &lt;monte at ohrt dot com&gt;&quot; has error The author tag does not have a valid e-mail address
-## smartylib/plugins/function.popup.php
+## [www/smartylib/plugins/function.popup.php](file-function.popup.php)
 
 1 Compilation errors
 
 - ERROR (line 0): Tag &quot;author&quot; with body &quot;@author Monte Ohrt &lt;monte at ohrt dot com&gt;&quot; has error The author tag does not have a valid e-mail address
-## smartylib/plugins/function.popup_init.php
+## [www/smartylib/plugins/function.popup_init.php](file-function.popup_init.php)
 
 1 Compilation errors
 
 - ERROR (line 0): Tag &quot;author&quot; with body &quot;@author Monte Ohrt &lt;monte at ohrt dot com&gt;&quot; has error The author tag does not have a valid e-mail address
-## smartylib/plugins/modifier.capitalize.php
+## [www/smartylib/plugins/modifier.capitalize.php](file-modifier.capitalize.php)
 
 1 Compilation errors
 
 - ERROR (line 0): Tag &quot;author&quot; with body &quot;@author Monte Ohrt &lt;monte at ohrt dot com&gt;&quot; has error The author tag does not have a valid e-mail address
-## smartylib/plugins/modifier.cat.php
+## [www/smartylib/plugins/modifier.cat.php](file-modifier.cat.php)
 
 1 Compilation errors
 
 - ERROR (line 0): Tag &quot;author&quot; with body &quot;@author Monte Ohrt &lt;monte at ohrt dot com&gt;&quot; has error The author tag does not have a valid e-mail address
-## smartylib/plugins/modifier.count_characters.php
+## [www/smartylib/plugins/modifier.count_characters.php](file-modifier.count_characters.php)
 
 1 Compilation errors
 
 - ERROR (line 0): Tag &quot;author&quot; with body &quot;@author Monte Ohrt &lt;monte at ohrt dot com&gt;&quot; has error The author tag does not have a valid e-mail address
-## smartylib/plugins/modifier.count_paragraphs.php
+## [www/smartylib/plugins/modifier.count_paragraphs.php](file-modifier.count_paragraphs.php)
 
 1 Compilation errors
 
 - ERROR (line 0): Tag &quot;author&quot; with body &quot;@author Monte Ohrt &lt;monte at ohrt dot com&gt;&quot; has error The author tag does not have a valid e-mail address
-## smartylib/plugins/modifier.count_sentences.php
+## [www/smartylib/plugins/modifier.count_sentences.php](file-modifier.count_sentences.php)
 
 1 Compilation errors
 
 - ERROR (line 0): Tag &quot;author&quot; with body &quot;@author Monte Ohrt &lt;monte at ohrt dot com&gt;&quot; has error The author tag does not have a valid e-mail address
-## smartylib/plugins/modifier.count_words.php
+## [www/smartylib/plugins/modifier.count_words.php](file-modifier.count_words.php)
 
 1 Compilation errors
 
 - ERROR (line 0): Tag &quot;author&quot; with body &quot;@author Monte Ohrt &lt;monte at ohrt dot com&gt;&quot; has error The author tag does not have a valid e-mail address
-## smartylib/plugins/modifier.date_format.php
+## [www/smartylib/plugins/modifier.date_format.php](file-modifier.date_format.php)
 
 1 Compilation errors
 
 - ERROR (line 0): Tag &quot;author&quot; with body &quot;@author Monte Ohrt &lt;monte at ohrt dot com&gt;&quot; has error The author tag does not have a valid e-mail address
-## smartylib/plugins/modifier.debug_print_var.php
+## [www/smartylib/plugins/modifier.debug_print_var.php](file-modifier.debug_print_var.php)
 
 1 Compilation errors
 
 - ERROR (line 0): Tag &quot;author&quot; with body &quot;@author Monte Ohrt &lt;monte at ohrt dot com&gt;&quot; has error The author tag does not have a valid e-mail address
-## smartylib/plugins/modifier.default.php
+## [www/smartylib/plugins/modifier.default.php](file-modifier.default.php)
 
 1 Compilation errors
 
 - ERROR (line 0): Tag &quot;author&quot; with body &quot;@author Monte Ohrt &lt;monte at ohrt dot com&gt;&quot; has error The author tag does not have a valid e-mail address
-## smartylib/plugins/modifier.escape.php
+## [www/smartylib/plugins/modifier.escape.php](file-modifier.escape.php)
 
 1 Compilation errors
 
 - ERROR (line 0): Tag &quot;author&quot; with body &quot;@author Monte Ohrt &lt;monte at ohrt dot com&gt;&quot; has error The author tag does not have a valid e-mail address
-## smartylib/plugins/modifier.indent.php
+## [www/smartylib/plugins/modifier.indent.php](file-modifier.indent.php)
 
 1 Compilation errors
 
 - ERROR (line 0): Tag &quot;author&quot; with body &quot;@author Monte Ohrt &lt;monte at ohrt dot com&gt;&quot; has error The author tag does not have a valid e-mail address
-## smartylib/plugins/modifier.lower.php
+## [www/smartylib/plugins/modifier.lower.php](file-modifier.lower.php)
 
 1 Compilation errors
 
 - ERROR (line 0): Tag &quot;author&quot; with body &quot;@author Monte Ohrt &lt;monte at ohrt dot com&gt;&quot; has error The author tag does not have a valid e-mail address
-## smartylib/plugins/modifier.nl2br.php
+## [www/smartylib/plugins/modifier.nl2br.php](file-modifier.nl2br.php)
 
 1 Compilation errors
 
 - ERROR (line 0): Tag &quot;author&quot; with body &quot;@author Monte Ohrt &lt;monte at ohrt dot com&gt;&quot; has error The author tag does not have a valid e-mail address
-## smartylib/plugins/modifier.regex_replace.php
+## [www/smartylib/plugins/modifier.regex_replace.php](file-modifier.regex_replace.php)
 
 1 Compilation errors
 
 - ERROR (line 0): Tag &quot;author&quot; with body &quot;@author Monte Ohrt &lt;monte at ohrt dot com&gt;&quot; has error The author tag does not have a valid e-mail address
-## smartylib/plugins/modifier.replace.php
+## [www/smartylib/plugins/modifier.replace.php](file-modifier.replace.php)
 
 1 Compilation errors
 
 - ERROR (line 0): Tag &quot;author&quot; with body &quot;@author Monte Ohrt &lt;monte at ohrt dot com&gt;&quot; has error The author tag does not have a valid e-mail address
-## smartylib/plugins/modifier.spacify.php
+## [www/smartylib/plugins/modifier.spacify.php](file-modifier.spacify.php)
 
 1 Compilation errors
 
 - ERROR (line 0): Tag &quot;author&quot; with body &quot;@author Monte Ohrt &lt;monte at ohrt dot com&gt;&quot; has error The author tag does not have a valid e-mail address
-## smartylib/plugins/modifier.string_format.php
+## [www/smartylib/plugins/modifier.string_format.php](file-modifier.string_format.php)
 
 1 Compilation errors
 
 - ERROR (line 0): Tag &quot;author&quot; with body &quot;@author Monte Ohrt &lt;monte at ohrt dot com&gt;&quot; has error The author tag does not have a valid e-mail address
-## smartylib/plugins/modifier.strip.php
+## [www/smartylib/plugins/modifier.strip.php](file-modifier.strip.php)
 
 1 Compilation errors
 
 - ERROR (line 0): Tag &quot;author&quot; with body &quot;@author Monte Ohrt &lt;monte at ohrt dot com&gt;&quot; has error The author tag does not have a valid e-mail address
-## smartylib/plugins/modifier.strip_tags.php
+## [www/smartylib/plugins/modifier.strip_tags.php](file-modifier.strip_tags.php)
 
 1 Compilation errors
 
 - ERROR (line 0): Tag &quot;author&quot; with body &quot;@author Monte Ohrt &lt;monte at ohrt dot com&gt;&quot; has error The author tag does not have a valid e-mail address
-## smartylib/plugins/modifier.truncate.php
+## [www/smartylib/plugins/modifier.truncate.php](file-modifier.truncate.php)
 
 1 Compilation errors
 
 - ERROR (line 0): Tag &quot;author&quot; with body &quot;@author Monte Ohrt &lt;monte at ohrt dot com&gt;&quot; has error The author tag does not have a valid e-mail address
-## smartylib/plugins/modifier.upper.php
+## [www/smartylib/plugins/modifier.upper.php](file-modifier.upper.php)
 
 1 Compilation errors
 
 - ERROR (line 0): Tag &quot;author&quot; with body &quot;@author Monte Ohrt &lt;monte at ohrt dot com&gt;&quot; has error The author tag does not have a valid e-mail address
-## smartylib/plugins/modifier.wordwrap.php
+## [www/smartylib/plugins/modifier.wordwrap.php](file-modifier.wordwrap.php)
 
 1 Compilation errors
 
 - ERROR (line 0): Tag &quot;author&quot; with body &quot;@author Monte Ohrt &lt;monte at ohrt dot com&gt;&quot; has error The author tag does not have a valid e-mail address
-## smartylib/plugins/outputfilter.trimwhitespace.php
+## [www/smartylib/plugins/outputfilter.trimwhitespace.php](file-outputfilter.trimwhitespace.php)
 
 1 Compilation errors
 
 - ERROR (line 0): Tag &quot;author&quot; with body &quot;@author Monte Ohrt &lt;monte at ohrt dot com&gt;&quot; has error The author tag does not have a valid e-mail address
-## smartylib/plugins/shared.escape_special_chars.php
+## [www/smartylib/plugins/shared.escape_special_chars.php](file-shared.escape_special_chars.php)
 
 1 Compilation errors
 
 - ERROR (line 0): Tag &quot;author&quot; with body &quot;@author Monte Ohrt &lt;monte at ohrt dot com&gt;&quot; has error The author tag does not have a valid e-mail address
-## smartylib/plugins/shared.make_timestamp.php
+## [www/smartylib/plugins/shared.make_timestamp.php](file-shared.make_timestamp.php)
 
 1 Compilation errors
 
 - ERROR (line 0): Tag &quot;author&quot; with body &quot;@author Monte Ohrt &lt;monte at ohrt dot com&gt;&quot; has error The author tag does not have a valid e-mail address
-## smartylib/Smarty.class.php
+## [www/smartylib/Smarty.class.php](file-Smarty.class.php)
 
 1 Compilation errors
 
