@@ -1,4 +1,4 @@
-## Forum Actions
+## Forum Board Actions
 
 #### Package
 \zorg\Forum

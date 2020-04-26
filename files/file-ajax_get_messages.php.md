@@ -1,7 +1,7 @@
-## FILE INCLUDES
+## Mobilezorg V2 - Retrieve recent Chat Messages
 
 #### Package
-\Default
+\zorg\Chat\Mobilezorg
 
 
 

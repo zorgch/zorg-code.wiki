@@ -1,7 +1,7 @@
-## FILE INCLUDES
+## Mobilezorg V2 - Post Chat Message
 
 #### Package
-\Default
+\zorg\Chat\Mobilezorg
 
 
 

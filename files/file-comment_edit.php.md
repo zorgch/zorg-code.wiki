@@ -1,10 +1,7 @@
-## File includes
+## Edit Comment Post-Action
 
 #### Package
-\Default
-#### include
-main.inc.php DEPRECATED
-forum.inc.php
+\zorg\Forum
 
 
 

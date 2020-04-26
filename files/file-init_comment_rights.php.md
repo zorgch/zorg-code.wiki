@@ -1,4 +1,4 @@
-## Fix Comment Threads Rights
+## Fix Comment Threads Rights.
 
 #### Package
 \zorg\Forum\Utils

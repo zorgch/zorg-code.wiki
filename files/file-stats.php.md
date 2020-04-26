@@ -1,6 +1,5 @@
-## Forum Comments Stats Generator
+## Forum Comments Stats Generator.
 Zeigt Forum Post Stats in Form eines Diagramm Posts/Monat mittels Line Graph generator
-
 #### Package
 \zorg\Forum
 #### author

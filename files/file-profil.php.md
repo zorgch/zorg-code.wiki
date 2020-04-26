@@ -1,10 +1,7 @@
-## File includes
+## Profile pages
 
 #### Package
-\Default
-#### include
-main.inc.php required
-core.model.php required
+\zorg\Usersystem
 
 
 

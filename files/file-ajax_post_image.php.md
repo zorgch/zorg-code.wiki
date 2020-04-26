@@ -1,7 +1,7 @@
-## FILE INCLUDES
+## Mobilezorg V2 - Post Image to Chat
 
 #### Package
-\Default
+\zorg\Chat\Mobilezorg
 
 
 

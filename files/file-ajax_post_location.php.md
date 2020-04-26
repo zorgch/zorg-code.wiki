@@ -1,7 +1,7 @@
-## FILE INCLUDES
+## Mobilezorg V2 - Post Location Map to Chat
 
 #### Package
-\Default
+\zorg\Chat\Mobilezorg
 
 
 

@@ -1,7 +1,7 @@
-## File includes
+## Mobilezorg V2 Home
 
 #### Package
-\Default
+\zorg\Chat\Mobilezorg
 
 
 
