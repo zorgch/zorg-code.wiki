@@ -65,7 +65,7 @@ Resets a User&#039;s password and sends the new one by e-mail
 - **author**: IneX
 - **version**: `1.0` 
 - **since**: `1.0` 
-- **global**: $pdo_db Usersystem Object, contains all User methods
+- **var**:  Object, contains all User methods
 #### getAdditionalChatMessages()
 
 Get additional Messages
@@ -82,7 +82,7 @@ Queries and returns additional Chat Messages from a specific starting point.
 - **author**: IneX
 - **version**: `1.0` 
 - **since**: `1.0` 
-- **global**: $pdo_db PDO-Database Object, active SQL-Connection
+- **var**:  Object, active SQL-Connection
 #### getChatMessages()
 
 Chat Messages
@@ -98,8 +98,8 @@ Query and output chat messages
 - **author**: IneX
 - **version**: `1.0` 
 - **since**: `1.0` 
-- **global**: $pdo_db PDO-Database Object, active SQL-Connection
-- **global**: $smarty Smarty Class-object, the template engine
+- **var**:  Object, active SQL-Connection
+- **var**:  Class-object, the template engine
 #### parseChatMessage()
 
 Parses a Chat Message before saving
@@ -115,7 +115,7 @@ Does various magics to add fancy stuff to a Chat Message before saving it
 - **author**: IneX
 - **version**: `1.0` 
 - **since**: `1.0` 
-- **global**: $pdo_db PDO-Database Object, active SQL-Connection
+- **var**:  Object, active SQL-Connection
 #### postAnfickMessage()
 
 Anfick
@@ -128,7 +128,7 @@ Fickt einen User aufs übelste an
 
 
 ##### Tags
-- **global**: $pdo_db PDO-Database Object, active SQL-Connection
+- **var**:  Object, active SQL-Connection
 #### postChatMessage()
 
 Save Chat Message
@@ -145,7 +145,7 @@ Saves a Chat Message to the Database
 - **author**: IneX
 - **version**: `1.0` 
 - **since**: `1.0` 
-- **global**: $pdo_db PDO-Database Object, active SQL-Connection
+- **var**:  Object, active SQL-Connection
 #### postGoogleMapsLocation()
 
 Save Geolocation as Chat Message
@@ -167,7 +167,7 @@ Example URL: http://maps.googleapis.com/maps/api/staticmap?size=640x480&amp;scal
 - **author**: IneX
 - **version**: `2.0` 
 - **since**: `1.0` method added
-- **since**: `2.0` <inex> 27.08.2019 included and added GOOGLE_API_KEY, maps.googleapis.com url and parameter adjustments
+- **since**: `2.0` `27.08.2019` `inex` included and added GOOGLE_API_KEY, maps.googleapis.com url and parameter adjustments
 #### saveBug()
 
 Save Bug
@@ -184,7 +184,7 @@ Saves a Bug Report to the Database
 - **author**: IneX
 - **version**: `1.0` 
 - **since**: `1.0` 
-- **global**: $pdo_db PDO-Database Object, active SQL-Connection
+- **var**:  Object, active SQL-Connection
 #### saveGoogleMapsImage()
 
 Google Maps API - staticmap
@@ -200,7 +200,7 @@ Grab and save a Google Maps Snapshot and save image into user&#039;s file direct
 - **author**: IneX
 - **version**: `1.0` 
 - **since**: `1.0` 
-- **global**: $pdo_db PDO-Database Object, active SQL-Connection
+- **var**:  Object, active SQL-Connection
 #### saveImage()
 
 Save Uploaded Image
@@ -216,8 +216,8 @@ Saves an uploaded image file into the user&#039;s file directory
 - **author**: IneX
 - **version**: `2.0` 
 - **since**: `1.0` method added
-- **since**: `2.0` <inex> 27.08.2019 Added Telegram Notification
-- **global**: $pdo_db PDO-Database Object, active SQL-Connection
+- **since**: `2.0` `27.08.2019` `inex` Added Telegram Notification
+- **var**:  Object, active SQL-Connection
 #### saveImageThumbnail()
 
 Image Thumbnail Download
@@ -233,7 +233,7 @@ Download a small preview thumbnail of an image link within a Chat Message for li
 - **author**: IneX
 - **version**: `1.0` 
 - **since**: `1.0` 
-- **global**: $pdo_db PDO-Database Object, active SQL-Connection
+- **var**:  Object, active SQL-Connection
 #### tagExtract()
 
 RezaSeyf/twitterHashtags

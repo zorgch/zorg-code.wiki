@@ -19,6 +19,16 @@ zorg\Layout
 * $Id: sunrise.inc.php 208 2004-05-08 17:12:27Z bb $
 #### date
 * 14.12.2003
+#### var
+* `Array` 
+* `Array` 
+* `Array` 
+* `Array` 
+* `Array` 
+* `Array` 
+* `Array` 
+* `Array` 
+* `Array` 
 
 ### Overview
 
@@ -148,7 +158,7 @@ Get coordinates
 
 
 **See also**
-- [\setCoords()](../\setCoords())
+- [\self::setCoords()](\self::setCoords())
 #### getDate()
 
 Get date
@@ -160,7 +170,7 @@ Get date
 
 
 **See also**
-- [\setDate()](../\setDate())
+- [\self::setDate()](\self::setDate())
 #### getLastSwatchBeat()
 
 
@@ -211,8 +221,9 @@ Set coordinates
 `public` `setCoords(int  $lat, int  $lon) : mixed`
 
 
-**See also**
-- [$lat, $lon]()
+##### Tags
+- **var**: `Array` Store current Latitude Value
+- **var**: `Array` Store current Longitude Value
 #### setDate()
 
 Set date
@@ -223,8 +234,10 @@ Set date
 `public` `setDate(int  $year, int  $month, int  $mday) : mixed`
 
 
-**See also**
-- [$year, $month, $mday]()
+##### Tags
+- **var**: `Array` 
+- **var**: `Array` 
+- **var**: `Array` 
 #### setTimestamp()
 
 Set timestamp
@@ -236,7 +249,7 @@ Set timestamp
 
 
 **See also**
-- [\setDate()](../\setDate())
+- [\self::setDate()](\self::setDate())
 #### setTimezone()
 
 

@@ -19,8 +19,8 @@
 ---
 ### Reports
 
-[Errors (131)](Errors)
+[Errors (83)](Errors)
 
-[Deprecated (0)](Deprecated)
+[Deprecated (29)](Deprecated)
 
 [Markers (3)](Markers)

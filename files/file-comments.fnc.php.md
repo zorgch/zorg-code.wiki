@@ -1,11 +1,7 @@
-## File includes
+## Comment Template-Resouce options
 
 #### Package
 \Default
-#### include
-smarty.inc.php required
-forum.inc.php required
-usersystem.inc.php required
 
 
 

@@ -66,7 +66,7 @@ Define global default Telegram Bot Settings
 
 sendDocument
 
-
+> Send as File
 * Inherited from [\send](class-send)
 
 `public` `document(mixed  $scope, mixed  $document, mixed  $caption = NULL, mixed  $parameters = []) : mixed`
@@ -76,7 +76,7 @@ sendDocument
 
 sendVenue
 
-
+> Send a static Location info for a certain Place
 * Inherited from [\send](class-send)
 
 `public` `event(mixed  $scope, float  $latitude, float  $longitude, mixed  $title, mixed  $address, mixed  $foursquare_id = NULL, mixed  $parameters = []) : mixed`
@@ -107,7 +107,7 @@ Cleanup Message for Telegram Messenger Notification
 
 sendMediaGroup
 
-
+> Send a compilation of multiple Media files (e.g. Photo Gallery)
 * Inherited from [\send](class-send)
 
 `public` `gallery(mixed  $scope, array  $inputMedia, mixed  $parameters = []) : mixed`
@@ -119,7 +119,7 @@ sendMediaGroup
 
 sendLocation
 
-
+> Send a Location Ping for a temporary amount of time
 * Inherited from [\send](class-send)
 
 `public` `location(mixed  $scope, float  $latitude, float  $longitude, mixed  $live_period = NULL, mixed  $parameters = []) : mixed`
@@ -153,7 +153,7 @@ Example: <a href="tg://user?id=123456789">inline mention of a user</a>
 
 sendMessage
 
-
+> Send as regular Chat-Message
 * Inherited from [\send](class-send)
 
 `public` `message(mixed  $scope, mixed  $text, mixed  $parameters = []) : mixed`
@@ -163,7 +163,7 @@ sendMessage
 
 sendPhoto
 
-
+> Send as Photo
 * Inherited from [\send](class-send)
 
 `public` `photo(mixed  $scope, mixed  $photo, mixed  $caption = NULL, mixed  $parameters = []) : mixed`
@@ -182,16 +182,17 @@ Schickt eine Notification an die Telegram Chats von Usern
 
 **See also**
 - [](https://core.telegram.org/bots/api)
-- [$botconfigs]()
-- [\usersystem::userHasTelegram()](\usersystem::userHasTelegram())
-- [\Telegram::formatText()](\Telegram::formatText())
-- [\Telegram::validateData()](\Telegram::validateData())
+**Uses**
+[\usersystem::userHasTelegram()](\usersystem::userHasTelegram())
+[\Telegram::formatText()](\Telegram::formatText())
+[\Telegram::validateData()](\Telegram::validateData())
 ##### Tags
 - **author**: IneX
 - **date**: 17.03.2018
 - **version**: `4.0` 
 - **since**: `1.0` 
 - **TODO**: implement this with TelegramBot\TelegramBotManager\BotManager?
+- **var**:  mit aktuellen Telegram-Bot Settings
 - **global**: object			$user			Globales Class-Object mit den User-Methoden & Variablen
 - **global**: array			$botconfigs		Array mit allen Telegram Bot-Configs
 #### validateData()

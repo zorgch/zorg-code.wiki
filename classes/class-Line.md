@@ -165,7 +165,7 @@ _No constants found_
 ##### Tags
 - **version**: `2.0` 
 - **since**: `1.0` <ashish> Original Method
-- **since**: `2.0` <inex> 09.12.2019 Fixed Class constructor from "function Line()" => __construct(), added option to pass imgage width & height
+- **since**: `2.0` `09.12.2019` `inex` Fixed Class constructor from "function Line()" => __construct(), added option to pass imgage width & height
 #### AddValue()
 
 
@@ -301,7 +301,7 @@ Spit out the graph
 - **since**: `1.0` <ashish> Original Method
 - **since**: `2.0` <cylander> zorg customizing, disabled some defaults
 - **since**: `2.5` <cylander> added option for 2nd x-axis label bar (Jahreszahlen)
-- **since**: `3.0` <inex> 09.12.2019 Enabled 2nd x-axis label by [z]cylander, some Styling improvement
+- **since**: `3.0` `09.12.2019` `inex` Enabled 2nd x-axis label by [z]cylander, some Styling improvement
 
 
 

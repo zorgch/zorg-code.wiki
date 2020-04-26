@@ -52,7 +52,7 @@ Adds an error and all it&#039;s details to the global {$errors} array
 - **author**: IneX
 - **version**: `1.0` 
 - **since**: `1.0` 
-- **global**: $errors Global Array to collect {$errors}
+- **global**: array $errors Global Array to collect {$errors}
 
 
 

@@ -107,7 +107,7 @@ Assign Model to $smarty Object
 
 ##### Tags
 - **version**: `1.0` 
-- **since**: `1.0` <inex> 29.08.2019 method added
+- **since**: `1.0` `29.08.2019` `inex` method added
 #### editComment()
 
 Edit Comment
@@ -120,7 +120,7 @@ Edit Comment
 
 ##### Tags
 - **version**: `1.0` 
-- **since**: `1.0` <inex> 29.08.2019 method added
+- **since**: `1.0` `29.08.2019` `inex` method added
 #### showOverview()
 
 Forum Overview
@@ -133,7 +133,7 @@ Forum Overview
 
 ##### Tags
 - **version**: `1.0` 
-- **since**: `1.0` <inex> 29.08.2019 method added
+- **since**: `1.0` `29.08.2019` `inex` method added
 #### showSearch()
 
 Comment Searchresults
@@ -146,7 +146,7 @@ Comment Searchresults
 
 ##### Tags
 - **version**: `1.0` 
-- **since**: `1.0` <inex> 29.08.2019 method added
+- **since**: `1.0` `29.08.2019` `inex` method added
 #### showThread()
 
 Forum Thread
@@ -159,7 +159,7 @@ Forum Thread
 
 ##### Tags
 - **version**: `1.0` 
-- **since**: `1.0` <inex> 29.08.2019 method added
+- **since**: `1.0` `29.08.2019` `inex` method added
 #### threadNotFound()
 
 Forum Thread not found
@@ -172,7 +172,7 @@ Forum Thread not found
 
 ##### Tags
 - **version**: `1.0` 
-- **since**: `1.0` <inex> 29.08.2019 method added
+- **since**: `1.0` `29.08.2019` `inex` method added
 
 
 

@@ -1,6 +1,5 @@
 ## Hunting z force DWZ update
 DWZ Punkte aller Spieler über alle Hz Games force-updaten
-
 #### Package
 \zorg\Games\HuntingZ
 #### author
@@ -9,10 +8,10 @@ DWZ Punkte aller Spieler über alle Hz Games force-updaten
 `1.1` 
 #### since
 `1.0` <biko> File added
-`1.1` <inex> 11.09.2019 code updates
+`1.1` `11.09.2019` `inex` code updates
+#### uses
 
-#### See also
-[\_update_hz_dwz()](../\_update_hz_dwz())
+
 
 
 

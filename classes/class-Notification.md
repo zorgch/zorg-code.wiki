@@ -61,12 +61,12 @@ Get a User&#039;s ENABLED Notification types
 `private` `get(int  $user_id) : array`
 
 
-**See also**
-- [usersystem::$default_notifications, usersystem::$notifications]()
 ##### Tags
 - **author**: IneX
 - **since**: `1.0` 
 - **version**: `1.0` <inex> 21.10.2018 method added
+- **var**: `Array` Array-Reference to Default Notification Settings
+- **var**: `Array` Array-Reference with Notifications Types
 - **global**: object $db Globales Class-Object mit allen MySQL-Methoden
 - **global**: object $user Globales Class-Object mit den User-Methoden & Variablen
 #### send()
@@ -100,7 +100,7 @@ E-Mail Hinweis über neue Nachricht senden
 - **author**: IneX
 - **version**: `2.0` 
 - **version**: `2.0` <inex> 21.10.2018 method moved from class Messagesystem() to class Notification()
-- **since**: `1.0` <inex> 15.05.2009 method added
+- **since**: `1.0` `15.05.2009` `inex` method added
 - **global**: object	$db				Globales Class-Object mit allen MySQL-Methoden
 - **global**: object	$user			Globales Class-Object mit den User-Methoden & Variablen
 

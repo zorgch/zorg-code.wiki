@@ -25,7 +25,7 @@ _No public properties found_
 #### Constants
 _No constants found_
 #### Public Methods
-[adjustThreadRecord()](#adjustThreadRecord) | [getLastComment()](#getLastComment) | [getLastUnreadComment()](#getLastUnreadComment) | [getNavigation()](#getNavigation) | [getNumPosts()](#getNumPosts) | [getNumUnread()](#getNumUnread) | [getRecordset()](#getRecordset) | [hasRecords()](#hasRecords) | [hasRights()](#hasRights) | [printChildPosts()](#printChildPosts) | [setLastSeen()](#setLastSeen) | [setRights()](#setRights) | 
+[adjustThreadRecord()](#adjustThreadRecord) | [getLastComment()](#getLastComment) | [getLastUnreadComment()](#getLastUnreadComment) | [getNavigation()](#getNavigation) | [getNumPosts()](#getNumPosts) | [getNumUnread()](#getNumUnread) | [getRecordset()](#getRecordset) | [hasRecords()](#hasRecords) | [hasRights()](#hasRights) | [printChildPosts()](#printChildPosts) `deprecated` | [setLastSeen()](#setLastSeen) | [setRights()](#setRights) | 
 
 
 
@@ -45,40 +45,34 @@ _No constants found_
 
 #### getLastComment()
 
-
+Holt den letzten Kommentar eines Threads
 
 
 * Inherited from [\Thread](class-Thread)
 
-`public` `getLastComment(  $board,   $thread_id) : array`
+`public` `getLastComment(string  $board, int  $thread_id) : array`
 `static` 
 
-##### Tags
-- **desc**: Holt den letzten Kommentar eines Threads
 #### getLastUnreadComment()
 
-
+Holt den letzten ungelesenen Kommentar
 
 
 * Inherited from [\Thread](class-Thread)
 
-`public` `getLastUnreadComment(mixed  $board,   $thread_id, mixed  $user_id) : array`
+`public` `getLastUnreadComment(mixed  $board, int  $thread_id, mixed  $user_id) : array`
 `static` 
 
-##### Tags
-- **desc**: Holt den letzten ungelesenen Kommentar
 #### getNavigation()
 
-
+returns the Thread-Title and its navigation-bar
 
 
 * Inherited from [\Thread](class-Thread)
 
-`public` `getNavigation(mixed  $board, mixed  $id,   $thread_id) : string`
+`public` `getNavigation(mixed  $board, mixed  $id, int  $thread_id) : string`
 `static` 
 
-##### Tags
-- **desc**: returns the Thread-Title and its navigation-bar
 #### getNumPosts()
 
 Get count of total comments per Thread
@@ -92,7 +86,7 @@ Get count of total comments per Thread
 ##### Tags
 - **version**: `1.1` 
 - **since**: `1.0` method added
-- **since**: `1.1` <inex> 29.08.2019 try-catch didn't catch a failed mysql-query, changed it therefore
+- **since**: `1.1` `29.08.2019` `inex` try-catch didn't catch a failed mysql-query, changed it therefore
 - **global**: object $db Globales Class-Object mit allen MySQL-Methoden
 #### getNumUnread()
 
@@ -121,7 +115,7 @@ Fetches a Thread and returns its Recordset
 ##### Tags
 - **version**: `2.0` 
 - **since**: `1.0` method added
-- **since**: `2.0` 06.11.2018 added parameter validation
+- **since**: `2.0` `06.11.2018` added parameter validation
 - **global**: object $db Globales Class-Object mit allen MySQL-Methoden
 #### hasRecords()
 
@@ -145,19 +139,14 @@ Fetches a Thread and returns its Recordset
 
 #### printChildPosts()
 
-
+Post-Recursion Function.
 
 
 * Inherited from [\Thread](class-Thread)
 
-`public` `printChildPosts(mixed  $board,   $parent_id,   $depth = array(&quot;space&quot;)) : void`
-`static` 
+`public` `printChildPosts(mixed  $board, int  $parent_id, array  $depth = array(&quot;space&quot;)) : void`
+`deprecated` see smartyresource_comments_get_childposts??? (26.10.2018)`static` 
 
-**See also**
-- [\smartyresource_comments_get_childposts](../\smartyresource_comments_get_childposts)
-##### Tags
-- **DEPRECATED**: ??? 26.10.2018
-- **desc**: Post-Recursion Function.
 #### setLastSeen()
 
 

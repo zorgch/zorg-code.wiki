@@ -21,7 +21,7 @@ _No public properties found_
 #### Constants
 _No constants found_
 #### Public Methods
-[getMail()](#getMail) | [getMailStatus()](#getMailStatus) | [getNumnewmessages()](#getNumnewmessages) | [getOverview()](#getOverview) | [newMail()](#newMail) | [replyMail()](#replyMail) | [writeError()](#writeError) | 
+[getMail()](#getMail) | [getMailStatus()](#getMailStatus) `deprecated` | [getNumnewmessages()](#getNumnewmessages) | [getOverview()](#getOverview) | [newMail()](#newMail) | [replyMail()](#replyMail) | [writeError()](#writeError) | 
 
 
 
@@ -31,29 +31,19 @@ _No constants found_
 
 #### getMail()
 
-
+Gibt eine Message aus
 
 
 * Inherited from [\ImapStatic](class-ImapStatic)
 
-`public` `getMail(  $id,   $imap) : string`
+`public` `getMail(int  $id, object  $imap) : string`
 
 
-##### Tags
-- **desc**: Gibt eine Message aus
 #### getMailStatus()
 
+holt infis aus einem mail heraus
 
-
-
-* Inherited from [\ImapStatic](class-ImapStatic)
-
-`public` `getMailStatus(  $uid,   $imap) : object`
-
-
-##### Tags
-- **desc**: holt infis aus einem mail heraus
-subject
+> subject
 from - Absender
 date - Sendedatum
 message_id - Message-ID
@@ -67,6 +57,11 @@ answered - Flag gesetzt
 deleted - Flag gesetzt
 seen - Flag gesetzt
 draft - Flag gesetzt
+* Inherited from [\ImapStatic](class-ImapStatic)
+
+`public` `getMailStatus(int  $uid, object  $imap) : object`
+`deprecated` 
+
 #### getNumnewmessages()
 
 
@@ -79,19 +74,17 @@ draft - Flag gesetzt
 
 #### getOverview()
 
-
+Gibt die Mailboxübersicht zurück
 
 
 * Inherited from [\ImapStatic](class-ImapStatic)
 
-`public` `getOverview(  $imap) : string`
+`public` `getOverview(object  $imap) : string`
 
 
-##### Tags
-- **desc**: Gibt die Mailbox?bersicht zur?ck
 #### newMail()
 
-
+Gibt ein Form zum Message schreiben zurück
 
 
 * Inherited from [\ImapStatic](class-ImapStatic)
@@ -99,23 +92,21 @@ draft - Flag gesetzt
 `public` `newMail(mixed  $toid = &quot;&quot;) : string`
 
 
-##### Tags
-- **desc**: Gibt ein Form zum Message schreiben zur?ck
 #### replyMail()
 
-
+Gibt ein Form zum Message schreiben zurück
 
 
 * Inherited from [\ImapStatic](class-ImapStatic)
 
-`public` `replyMail(mixed  $imap,   $message_id = &quot;&quot;) : string`
+`public` `replyMail(mixed  $imap, int  $message_id = &quot;&quot;) : string`
 
 
-##### Tags
-- **desc**: Gibt ein Form zum Message schreiben zur?ck
+**Uses**
+[\imap::getMessage()](\imap::getMessage())
 #### writeError()
 
-
+Speichert IMAP Errors in der DB ab.
 
 
 * Inherited from [\ImapStatic](class-ImapStatic)
@@ -123,8 +114,6 @@ draft - Flag gesetzt
 `public` `writeError() : void`
 
 
-##### Tags
-- **desc**: Speichert IMAP Errors in der DB ab.
 
 
 

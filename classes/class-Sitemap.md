@@ -87,7 +87,7 @@ _No constants found_
 
 #### __construct()
 
-
+Class Constructor
 
 
 * Inherited from [\MVC\Sitemap](class-Sitemap)
@@ -97,7 +97,7 @@ _No constants found_
 
 ##### Tags
 - **version**: `1.0` 
-- **since**: `1.0` <inex> 07.12.2019 method added
+- **since**: `1.0` `07.12.2019` `inex` method added
 #### assign_model_to_smarty()
 
 Assign Model to $smarty Object
@@ -110,10 +110,10 @@ Assign Model to $smarty Object
 
 ##### Tags
 - **version**: `1.0` 
-- **since**: `1.0` <inex> 29.08.2019 method added
+- **since**: `1.0` `29.08.2019` `inex` method added
 #### load_apods()
 
-
+APOD Bilder Liste
 
 
 * Inherited from [\MVC\Sitemap](class-Sitemap)
@@ -123,10 +123,10 @@ Assign Model to $smarty Object
 
 ##### Tags
 - **version**: `1.0` 
-- **since**: `1.0` <inex> 07.12.2019 method added
+- **since**: `1.0` `07.12.2019` `inex` method added
 #### load_books()
 
-
+Books Liste
 
 
 * Inherited from [\MVC\Sitemap](class-Sitemap)
@@ -136,10 +136,10 @@ Assign Model to $smarty Object
 
 ##### Tags
 - **version**: `1.0` 
-- **since**: `1.0` <inex> 07.12.2019 method added
+- **since**: `1.0` `07.12.2019` `inex` method added
 #### load_bugs()
 
-
+Bugliste
 
 
 * Inherited from [\MVC\Sitemap](class-Sitemap)
@@ -149,10 +149,10 @@ Assign Model to $smarty Object
 
 ##### Tags
 - **version**: `1.0` 
-- **since**: `1.0` <inex> 07.12.2019 method added
+- **since**: `1.0` `07.12.2019` `inex` method added
 #### load_events()
 
-
+Eventliste
 
 
 * Inherited from [\MVC\Sitemap](class-Sitemap)
@@ -162,10 +162,10 @@ Assign Model to $smarty Object
 
 ##### Tags
 - **version**: `1.0` 
-- **since**: `1.0` <inex> 07.12.2019 method added
+- **since**: `1.0` `07.12.2019` `inex` method added
 #### load_files()
 
-
+Liste von User-Files
 
 
 * Inherited from [\MVC\Sitemap](class-Sitemap)
@@ -175,10 +175,10 @@ Assign Model to $smarty Object
 
 ##### Tags
 - **version**: `1.0` 
-- **since**: `1.0` <inex> 19.12.2019 method added
+- **since**: `1.0` `19.12.2019` `inex` method added
 #### load_galleries()
 
-
+Bildergalerien
 
 
 * Inherited from [\MVC\Sitemap](class-Sitemap)
@@ -188,10 +188,10 @@ Assign Model to $smarty Object
 
 ##### Tags
 - **version**: `1.0` 
-- **since**: `1.0` <inex> 07.12.2019 method added
+- **since**: `1.0` `07.12.2019` `inex` method added
 #### load_pages()
 
-
+Liste von Pages
 
 
 * Inherited from [\MVC\Sitemap](class-Sitemap)
@@ -201,10 +201,10 @@ Assign Model to $smarty Object
 
 ##### Tags
 - **version**: `1.0` 
-- **since**: `1.0` <inex> 07.12.2019 method added
+- **since**: `1.0` `07.12.2019` `inex` method added
 #### load_recipies()
 
-
+Rezepte Liste
 
 
 * Inherited from [\MVC\Sitemap](class-Sitemap)
@@ -214,10 +214,10 @@ Assign Model to $smarty Object
 
 ##### Tags
 - **version**: `1.0` 
-- **since**: `1.0` <inex> 07.12.2019 method added
+- **since**: `1.0` `07.12.2019` `inex` method added
 #### load_tauschartikel()
 
-
+Tauschartikel Liste
 
 
 * Inherited from [\MVC\Sitemap](class-Sitemap)
@@ -227,10 +227,10 @@ Assign Model to $smarty Object
 
 ##### Tags
 - **version**: `1.0` 
-- **since**: `1.0` <inex> 07.12.2019 method added
+- **since**: `1.0` `07.12.2019` `inex` method added
 #### load_templates()
 
-
+Templateliste
 
 
 * Inherited from [\MVC\Sitemap](class-Sitemap)
@@ -240,10 +240,10 @@ Assign Model to $smarty Object
 
 ##### Tags
 - **version**: `1.0` 
-- **since**: `1.0` <inex> 07.12.2019 method added
+- **since**: `1.0` `07.12.2019` `inex` method added
 #### load_threads()
 
-
+Forum Threads Liste
 
 
 * Inherited from [\MVC\Sitemap](class-Sitemap)
@@ -253,10 +253,10 @@ Assign Model to $smarty Object
 
 ##### Tags
 - **version**: `1.0` 
-- **since**: `1.0` <inex> 07.12.2019 method added
+- **since**: `1.0` `07.12.2019` `inex` method added
 #### load_users()
 
-
+Userprofil Liste
 
 
 * Inherited from [\MVC\Sitemap](class-Sitemap)
@@ -266,10 +266,10 @@ Assign Model to $smarty Object
 
 ##### Tags
 - **version**: `1.0` 
-- **since**: `1.0` <inex> 07.12.2019 method added
+- **since**: `1.0` `07.12.2019` `inex` method added
 #### load_wetten()
 
-
+Liste der Wetten
 
 
 * Inherited from [\MVC\Sitemap](class-Sitemap)
@@ -279,7 +279,7 @@ Assign Model to $smarty Object
 
 ##### Tags
 - **version**: `1.0` 
-- **since**: `1.0` <inex> 07.12.2019 method added
+- **since**: `1.0` `07.12.2019` `inex` method added
 
 
 

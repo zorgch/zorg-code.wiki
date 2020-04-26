@@ -2,7 +2,7 @@
 Instanziert und konfiguriert ein neues Smarty-Object. Dieses wird in
 der globalen Variable $smarty gespeichert.
 #### Package
-\zorg\Smarty\Templates
+\zorg\Smarty
 #### author
 [z]biko
 #### date
@@ -27,7 +27,7 @@ der globalen Variable $smarty gespeichert.
 * load_navigation
 * load_packages
 * menu
-* package_path
+* package_path `deprecated`
 * smarty_remove_invalid_html
 * smartyresource_tpl_get_secure
 * smartyresource_tpl_get_template

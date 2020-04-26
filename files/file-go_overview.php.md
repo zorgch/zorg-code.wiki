@@ -3,9 +3,10 @@
 ...
 ...
 #### Package
-\zorg\GO
+\zorg\Games\Go
 #### author
-[z]bert, [z]domi
+[z]bert
+[z]domi
 #### date
 nn.nn.nnnn
 #### version

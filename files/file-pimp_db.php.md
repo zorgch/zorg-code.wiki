@@ -1,6 +1,5 @@
 ## Pimp Names DB-Admin
 coded by [z]keep3r
-
 #### Package
 \zorg\Games\Pimp
 #### author

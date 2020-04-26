@@ -107,7 +107,7 @@ Assign Model to $smarty Object
 
 ##### Tags
 - **version**: `1.0` 
-- **since**: `1.0` <inex> 29.08.2019 method added
+- **since**: `1.0` `29.08.2019` `inex` method added
 #### getGamedata()
 
 
@@ -120,7 +120,7 @@ Assign Model to $smarty Object
 
 ##### Tags
 - **version**: `1.0` 
-- **since**: `1.0` <inex> 29.08.2019 method added
+- **since**: `1.0` `29.08.2019` `inex` method added
 #### showGame()
 
 
@@ -133,7 +133,7 @@ Assign Model to $smarty Object
 
 ##### Tags
 - **version**: `1.0` 
-- **since**: `1.0` <inex> 29.08.2019 method added
+- **since**: `1.0` `29.08.2019` `inex` method added
 #### showHighscores()
 
 
@@ -146,7 +146,7 @@ Assign Model to $smarty Object
 
 ##### Tags
 - **version**: `1.0` 
-- **since**: `1.0` <inex> 29.08.2019 method added
+- **since**: `1.0` `29.08.2019` `inex` method added
 #### showKartenberg()
 
 
@@ -159,7 +159,7 @@ Assign Model to $smarty Object
 
 ##### Tags
 - **version**: `1.0` 
-- **since**: `1.0` <inex> 29.08.2019 method added
+- **since**: `1.0` `29.08.2019` `inex` method added
 #### showOverview()
 
 
@@ -172,7 +172,7 @@ Assign Model to $smarty Object
 
 ##### Tags
 - **version**: `1.0` 
-- **since**: `1.0` <inex> 29.08.2019 method added
+- **since**: `1.0` `29.08.2019` `inex` method added
 
 
 

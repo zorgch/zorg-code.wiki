@@ -49,8 +49,9 @@ Activity hinzufügen
 `public` `addActivity(int  $fromUser, int  $forUser, string  $activity, string  $activityArea = NULL, mixed  $values = NULL) : bool`
 `static` 
 
-**See also**
-- [Activities::checkAllowActivities(), Telegram::send::message()]()
+**Uses**
+[\Activities::checkAllowActivities()](\Activities::checkAllowActivities())
+[Telegram::send::message()]()
 ##### Tags
 - **author**: IneX
 - **date**: 13.09.2009
@@ -197,7 +198,7 @@ Triggers Telegram-Messenger updates for an Activity
 `static` 
 
 **See also**
-- [\checkAllowActivities()](../\checkAllowActivities())
+- [\checkAllowActivities()](\checkAllowActivities())
 ##### Tags
 - **author**: IneX
 - **date**: 18.09.2018
@@ -236,8 +237,8 @@ Activity entfernen
 `static` 
 
 **See also**
-- [delete-activity.php]()
 - [\Activities::getActivityOwner()](\Activities::getActivityOwner())
+- [AJAX-Action in delete-activity](https://github.com/zorgch/zorg-code/blob/master/www/js/ajax/activities/delete-activity.php)
 ##### Tags
 - **author**: IneX
 - **date**: 24.07.2018

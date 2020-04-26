@@ -10,8 +10,7 @@
 
 
 ### Classes
-* [OCR](classes/OCR): _class OCR
-schrifterkennung aus bildern, welche mit php generiert wurden._
+* [OCR](classes/OCR): _OCR - Schrifterkennung aus Bildern_
 
 
 

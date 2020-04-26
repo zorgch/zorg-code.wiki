@@ -20,31 +20,31 @@ In der DB gibt es kein Table "chess_board", nur "chess_board_old"? / IneX, 18.04
 ### Methods
 * buildHistory
 * buildInit
-* buildTitle
+* buildTitle `deprecated`
 * createGame
-* doMove
+* doMove `deprecated`
 * figurePlacedOnBoard
 * getCurrentPlayer
-* getFigure
-* getMyFigureColor
+* getFigure `deprecated`
+* getMyFigureColor `deprecated`
 * getOpenChessGames
-* hasBeenMoved
+* hasBeenMoved `deprecated`
 * highlightLastMove
 * isBishopMoveValid
-* isFieldTaken
+* isFieldTaken `deprecated`
 * isKingInChess
 * isKingMoveValid
 * isKnightMoveValid
 * isPawnMoveValid
-* isPlayerOnField
+* isPlayerOnField `deprecated`
 * isQueenMoveValid
 * isRookMoveValid
-* isRookOnField
+* isRookOnField `deprecated`
 * moveWasMade
-* setStartingplayer
+* setStartingplayer `deprecated`
 * turnBoard
-* writeHistory
-* writeMoveToDB
+* writeHistory `deprecated`
+* writeMoveToDB `deprecated`
 * xy2htmlXY
 
 

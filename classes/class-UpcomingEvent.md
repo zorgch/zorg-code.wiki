@@ -62,9 +62,9 @@ Telegram Notification for an upcoming Event
 `public` `notify(int  $starts_in_hours = null) : bool`
 
 
-**See also**
-- [Telegram::send::event()]()
-- [\UpcomingEvent::getUpcomingEvent()](\UpcomingEvent::getUpcomingEvent())
+**Uses**
+[Telegram::send::event()]()
+[\UpcomingEvent::getUpcomingEvent()](\UpcomingEvent::getUpcomingEvent())
 ##### Tags
 - **global**: object $telegram Globales Class-Object mit den Telegram-Methoden
 

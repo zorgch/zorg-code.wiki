@@ -1,7 +1,7 @@
 ## MVC core controller
 
 #### Package
-\zorg\MVC
+\zorg\MVC\Controller
 #### author
 IneX
 

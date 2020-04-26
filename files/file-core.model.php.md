@@ -1,7 +1,7 @@
 ## MVC core model
 
 #### Package
-\zorg
+\zorg\MVC\Model
 #### author
 IneX
 

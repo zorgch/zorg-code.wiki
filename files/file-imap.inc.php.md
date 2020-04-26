@@ -2,8 +2,8 @@
 
 #### Package
 \Default
-#### DEPRECATED
-
+#### deprecated
+IMAP wird nicht mehr genutzt
 
 
 

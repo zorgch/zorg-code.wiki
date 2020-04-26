@@ -123,7 +123,7 @@ Findet alle Events der nächsten 7 Tagen und gibt diese als PHP-Array zurück
 ##### Tags
 - **version**: `1.1` 
 - **since**: `1.0` Method added
-- **since**: `1.1` <inex> 17.04.2020 SQL Slow-Query optimization
+- **since**: `1.1` `17.04.2020` `inex` SQL Slow-Query optimization
 - **global**: object $user Globales Class-Object mit den User-Methoden & Variablen
 - **global**: object $db Globales Class-Object mit allen MySQL-Methoden
 #### getNumNewEvents()

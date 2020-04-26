@@ -125,16 +125,17 @@ Schickt eine Notification an die Telegram Chats von Usern
 
 **See also**
 - [](https://core.telegram.org/bots/api)
-- [$botconfigs]()
-- [\usersystem::userHasTelegram()](\usersystem::userHasTelegram())
-- [\Telegram::formatText()](\Telegram::formatText())
-- [\Telegram::validateData()](\Telegram::validateData())
+**Uses**
+[\usersystem::userHasTelegram()](\usersystem::userHasTelegram())
+[\Telegram::formatText()](\Telegram::formatText())
+[\Telegram::validateData()](\Telegram::validateData())
 ##### Tags
 - **author**: IneX
 - **date**: 17.03.2018
 - **version**: `4.0` 
 - **since**: `1.0` 
 - **TODO**: implement this with TelegramBot\TelegramBotManager\BotManager?
+- **var**:  mit aktuellen Telegram-Bot Settings
 - **global**: object			$user			Globales Class-Object mit den User-Methoden & Variablen
 - **global**: array			$botconfigs		Array mit allen Telegram Bot-Configs
 #### validateData()

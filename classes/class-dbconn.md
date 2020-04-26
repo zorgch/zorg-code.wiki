@@ -91,7 +91,7 @@ dbconn constructor.
 
 ##### Tags
 - **version**: `1.0` 
-- **since**: `1.0` <kassiopaia> 03.11.2019 method added
+- **since**: `1.0` `03.11.2019` `kassiopaia` method added
 #### dbconn()
 
 MySQL DB Verbindungsaufbau
@@ -104,7 +104,7 @@ MySQL DB Verbindungsaufbau
 
 ##### Tags
 - **version**: `3.0` 
-- **since**: `3.0` <inex> 10.11.2017 method code optimized
+- **since**: `3.0` `10.11.2017` `inex` method code optimized
 - **TODO**: kassiopaia: mysql_select_charset() & $this->conn() müssen noch => php7.x ready gemacht werden?
 #### fetch()
 
@@ -132,11 +132,11 @@ Fügt eine neue Row anhand eines assoziativen Arrays in eine DB-Table. Die Keys 
 - **author**: [z]biko
 - **version**: `2.5` 
 - **since**: `1.0` method added
-- **since**: `2.0` <inex> 26.05.2019 improved code, additional parameter and logging
-- **since**: `2.5` <inex> 27.09.2019 added fix for "NOW()" instead of NOW()
+- **since**: `2.0` `26.05.2019` `inex` improved code, additional parameter and logging
+- **since**: `2.5` `27.09.2019` `inex` added fix for "NOW()" instead of NOW()
 #### lastid()
 
-gibt die letzte Autoincrement ID zurück
+gibt die letzte Autoincrement ID zurück.
 
 
 * Inherited from [\dbconn](class-dbconn)
@@ -156,7 +156,7 @@ Gibt die Errormeldungen formatiert zurück
 
 #### num()
 
-Gibt die Anzahl betroffener Datensätze zurück
+Gibt die Anzahl betroffener Datensätze zurück.
 
 
 * Inherited from [\dbconn](class-dbconn)
@@ -166,7 +166,7 @@ Gibt die Anzahl betroffener Datensätze zurück
 
 #### numfields()
 
-Gibt die Anzahl betroffener Felder zurück
+Gibt die Anzahl betroffener Felder zurück.
 
 
 * Inherited from [\dbconn](class-dbconn)
@@ -187,8 +187,8 @@ Führt ein SQL-Query aus
 ##### Tags
 - **version**: `2.1` 
 - **since**: `1.0` method added
-- **since**: `2.0` <inex> 06.11.2018 added mysql_affected_rows()-result for UPDATE-queries
-- **since**: `2.1` <inex> 07.08.2019 changed return mysql_insert_id() & mysql_affected_rows() to return row-id or true
+- **since**: `2.0` `06.11.2018` `inex` added mysql_affected_rows()-result for UPDATE-queries
+- **since**: `2.1` `07.08.2019` `inex` changed return mysql_insert_id() & mysql_affected_rows() to return row-id or true
 #### saveerror()
 
 Speichert SQL-Errors in der DB
@@ -201,7 +201,7 @@ Speichert SQL-Errors in der DB
 
 #### seek()
 
-Setzt den Zeiger auf einen Datensatz
+Setzt den Zeiger auf einen Datensatz.
 
 
 * Inherited from [\dbconn](class-dbconn)
@@ -211,7 +211,7 @@ Setzt den Zeiger auf einen Datensatz
 
 #### tables()
 
-Gibt s?mtliche Tabellennamen einer DB als Array zurück
+Gibt sämtliche Tabellennamen einer DB als Array zurück.
 
 
 * Inherited from [\dbconn](class-dbconn)
@@ -233,9 +233,9 @@ Gibt s?mtliche Tabellennamen einer DB als Array zurück
 - **author**: [z]biko
 - **version**: `3.0` 
 - **since**: `1.0` method added
-- **since**: `1.1` 10.11.2017 added 3rd optional parameter $funktion for better logging
-- **since**: `2.0` 20.08.2018 added return as mysql_affected_rows()
-- **since**: `3.0` 05.11.2018 fixed iteration for $id (WHERE x=y) building, depending if array or integer is provided
+- **since**: `1.1` `10.11.2017` added 3rd optional parameter $funktion for better logging
+- **since**: `2.0` `20.08.2018` added return as mysql_affected_rows()
+- **since**: `3.0` `05.11.2018` fixed iteration for $id (WHERE x=y) building, depending if array or integer is provided
 - **FIXME**: nicht PHP7.x-kompatibel
 - **FIXME**: array($id) soll nicht key,value-Pairs parsen, sondern direkt der Vergleich (z.B. "id>2"), aktuell kann nur auf 1 name & mehrere exakte values geprüft werden: "a=b OR a=c"
 - **TODO**: change all usages of $db->update to pass associative array elements, like 'name'=>'Barbara Harris'.

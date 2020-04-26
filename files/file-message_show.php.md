@@ -8,9 +8,10 @@ IneX
 14.06.2009
 #### version
 `1.0` 
+#### var
+`Array` Array mit allen Uservariablen
 #### global
-array $user Array mit allen Uservariablen
-array $db Array mit allen MySQL-Datenbankvariablen
+object $db Globales Class-Object mit allen MySQL-Methoden
 
 #### See also
 [\Messagesystem](../\Messagesystem)

@@ -25,7 +25,7 @@
 * cURLfetchUrl
 * datename
 * datetimeToTimestamp
-* emailusername
+* emailusername `deprecated`
 * escape_text
 * fileExists
 * fileHash
@@ -37,7 +37,7 @@
 * gmt_diff
 * html_tag
 * htmlcolor2array
-* isMobileClient
+* isMobileClient `deprecated`
 * maxwordlength
 * print_array
 * quote

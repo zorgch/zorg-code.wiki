@@ -3,6 +3,7 @@
 ---
 
 ## OCR
+Schrifterkennung aus bildern, welche mit php generiert wurden.
 requires: gdlib
 
 
@@ -91,7 +92,7 @@ _No constants found_
 
 #### OCR()
 
-
+Klassenkonstruktor - $fonttype als int-Kennung der gdlib
 
 
 * Inherited from [\OCR](class-OCR)
@@ -99,6 +100,8 @@ _No constants found_
 `public` `OCR(mixed  $fonttype, mixed  $fontset = array()) : mixed`
 
 
+##### Tags
+- **params**: int $fonttype
 #### scan_image()
 
 

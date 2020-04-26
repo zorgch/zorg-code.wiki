@@ -32,8 +32,8 @@ zorg\Usersystem
 * `1.0` class added
 * `2.0` additional methods added
 * `3.0` code optimizations and new methods
-* `4.0` 10.12.2018 major refactorings & migrated methods from profil.php as part of the usersystem()-class
-* `5.0` 26.12.2018 Bug #769: 'usertyp'-Spalte entspricht neu einer Usergruppe aus dem Table 'usergroups' (quasi als Foreign-Key)
+* `4.0` `10.12.2018` major refactorings & migrated methods from profil.php as part of the usersystem()-class
+* `5.0` `26.12.2018` Bug #769: 'usertyp'-Spalte entspricht neu einer Usergruppe aus dem Table 'usergroups' (quasi als Foreign-Key)
 
 ### Overview
 
@@ -42,7 +42,7 @@ zorg\Usersystem
 #### Constants
 _No constants found_
 #### Public Methods
-[__construct()](#__construct) | [activate_user()](#activate_user) | [cacheGravatarImages()](#cacheGravatarImages) | [checkimage()](#checkimage) | [create_newuser()](#create_newuser) | [exec_aussperren()](#exec_aussperren) | [exec_changeprofile()](#exec_changeprofile) | [exec_newpassword()](#exec_newpassword) | [exec_uploadimage()](#exec_uploadimage) | [exportGravatarImages()](#exportGravatarImages) | [get_and_create_user_files_dir()](#get_and_create_user_files_dir) | [get_gravatar()](#get_gravatar) | [getFormFieldUserlist()](#getFormFieldUserlist) | [id2mailuser()](#id2mailuser) | [id2user()](#id2user) | [id2useremail()](#id2useremail) | [invalidate_session()](#invalidate_session) | [is_lockedout()](#is_lockedout) | [is_loggedin()](#is_loggedin) | [ismobile()](#ismobile) | [link_userpage()](#link_userpage) | [logerror()](#logerror) | [login()](#login) | [logout()](#logout) | [new_pass()](#new_pass) | [online_users()](#online_users) | [password_gen()](#password_gen) | [quote()](#quote) | [regcode_gen()](#regcode_gen) | [set_page_style()](#set_page_style) | [user2id()](#user2id) | [userHasTelegram()](#userHasTelegram) | [userImage()](#userImage) | [userpagelink()](#userpagelink) | [userpic()](#userpic) | [userprofile_link()](#userprofile_link) | 
+[__construct()](#__construct) | [activate_user()](#activate_user) | [cacheGravatarImages()](#cacheGravatarImages) | [checkimage()](#checkimage) | [create_newuser()](#create_newuser) | [exec_aussperren()](#exec_aussperren) | [exec_changeprofile()](#exec_changeprofile) | [exec_newpassword()](#exec_newpassword) | [exec_uploadimage()](#exec_uploadimage) | [exportGravatarImages()](#exportGravatarImages) | [get_and_create_user_files_dir()](#get_and_create_user_files_dir) | [get_gravatar()](#get_gravatar) | [getFormFieldUserlist()](#getFormFieldUserlist) `deprecated` | [id2mailuser()](#id2mailuser) `deprecated` | [id2user()](#id2user) | [id2useremail()](#id2useremail) | [invalidate_session()](#invalidate_session) | [is_lockedout()](#is_lockedout) | [is_loggedin()](#is_loggedin) | [ismobile()](#ismobile) | [link_userpage()](#link_userpage) `deprecated` | [logerror()](#logerror) | [login()](#login) | [logout()](#logout) | [new_pass()](#new_pass) | [online_users()](#online_users) | [password_gen()](#password_gen) | [quote()](#quote) | [regcode_gen()](#regcode_gen) | [set_page_style()](#set_page_style) | [user2id()](#user2id) | [userHasTelegram()](#userHasTelegram) | [userImage()](#userImage) | [userpagelink()](#userpagelink) `deprecated` | [userpic()](#userpic) `deprecated` | [userprofile_link()](#userprofile_link) | 
 
 
 
@@ -80,8 +80,8 @@ Default Userprofile Settings
 `public` `$default_clan_tag`
 
 
-**See also**
-- [\usersystem::exec_changeprofile()](\usersystem::exec_changeprofile())
+##### Tags
+- **used-by**: usersystem::exec_changeprofile()
 #### default_firstname
 
 
@@ -537,18 +537,22 @@ Klassen Konstruktor
 
 
 **See also**
-- [ZORG_SESSION_ID, ZORG_COOKIE_SESSION, ZORG_COOKIE_USERID, ZORG_COOKIE_USERPW]()
 - [usersystem::login(), usersystem::invalidate_session(), timestamp()]()
+**Uses**
+[\ZORG_SESSION_ID](\ZORG_SESSION_ID)
+[\ZORG_COOKIE_SESSION](\ZORG_COOKIE_SESSION)
+[\ZORG_COOKIE_USERID](\ZORG_COOKIE_USERID)
+[\ZORG_COOKIE_USERPW](\ZORG_COOKIE_USERPW)
 ##### Tags
 - **TODO**: Will be deprecated in PHP7! -> http://php.net/manual/de/migration70.deprecated.php
 - **author**: [z]biko
 - **author**: IneX
 - **version**: `4.1` 
 - **since**: `1.0` method added
-- **since**: `2.0` <inex> 20.11.2018 code & query optimizations, updated Cookie & Session info taken from config.inc.php
-- **since**: `3.0` <inex> 27.11.2018 refactored User-Object instantiation if $_SESSION[user_id] is missing but Session-Cookie is there
-- **since**: `4.0` <inex> 10.12.2018 adjusted reading the Autologin-Cookies (cannot be dependent on the Session-Cookie, doh!)
-- **since**: `4.1` <inex> 02.11.2019 fixed ENUM("0")-Values from User DB-Record wrongfully set=true instead of =false
+- **since**: `2.0` `20.11.2018` `inex` code & query optimizations, updated Cookie & Session info taken from config.inc.php
+- **since**: `3.0` `27.11.2018` `inex` refactored User-Object instantiation if $_SESSION[user_id] is missing but Session-Cookie is there
+- **since**: `4.0` `10.12.2018` `inex` adjusted reading the Autologin-Cookies (cannot be dependent on the Session-Cookie, doh!)
+- **since**: `4.1` `02.11.2019` `inex` fixed ENUM("0")-Values from User DB-Record wrongfully set=true instead of =false
 #### activate_user()
 
 User aktivieren
@@ -560,12 +564,11 @@ Aktiviert einen Useraccount mittels Regcode
 `public` `activate_user(string  $regcode) : bool`
 
 
-**See also**
-- [\self::$error_message](\self::$error_message)
 ##### Tags
 - **version**: `2.0` 
 - **since**: `1.0` Method added
-- **since**: `2.0` <inex> 07.12.2019 Fixed $regcode check and response for profil.php
+- **since**: `2.0` `07.12.2019` `inex` Fixed $regcode check and response for profil.php
+- **var**: `Array` String to store any Error message for later output
 - **global**: object $db Globales Class-Object mit allen MySQL-Methoden
 #### cacheGravatarImages()
 
@@ -580,7 +583,7 @@ Fetch Gravatar images for Userlist
 ##### Tags
 - **author**: IneX
 - **version**: `1.0` 
-- **since**: `1.0` <inex> 12.07.2018 function added
+- **since**: `1.0` `12.07.2018` `inex` function added
 - **global**: object $db Globales Class-Object mit allen MySQL-Methoden
 #### checkimage()
 
@@ -592,17 +595,17 @@ Userpic prüfen
 `public` `checkimage(  $userid) : string|bool`
 
 
-**See also**
-- [\USER_IMGPATH](../\USER_IMGPATH)
-- [\USER_IMGEXTENSION](../\USER_IMGEXTENSION)
+**Uses**
+[\USER_IMGPATH](\USER_IMGPATH)
+[\USER_IMGEXTENSION](\USER_IMGEXTENSION)
 ##### Tags
 - **author**: [z]biko
 - **author**: IneX
 - **version**: `3.1` 
 - **since**: `1.0` Method added
-- **since**: `2.0` <inex> 11.07.2018 added check for locally cached Gravatar, replaced 'file_exists' with 'stream_resolve_include_path'
-- **since**: `3.0` <inex> 16.07.2018 Method now returns path to userpic (or queried Gravatar result) as string, instead of true.
-- **since**: `3.1` <inex> 18.04.2020 replaced 'stream_resolve_include_path' with more performant 'is_file' (https://stackoverflow.com/a/19589043/5750030)
+- **since**: `2.0` `11.07.2018` `inex` added check for locally cached Gravatar, replaced 'file_exists' with 'stream_resolve_include_path'
+- **since**: `3.0` `16.07.2018` `inex` Method now returns path to userpic (or queried Gravatar result) as string, instead of true.
+- **since**: `3.1` `18.04.2020` `inex` replaced 'stream_resolve_include_path' with more performant 'is_file' (https://stackoverflow.com/a/19589043/5750030)
 #### create_newuser()
 
 Benutzer erstellen
@@ -613,13 +616,14 @@ Benutzer erstellen
 `public` `create_newuser(string  $username, string  $pw, string  $pw2, string  $email) : string`
 
 
-**See also**
-- [crypt_pw(), t()]()
+**Uses**
+[\crypt_pw()](\crypt_pw())
+[\t()](\t())
 ##### Tags
 - **version**: `3.0` 
 - **since**: `1.0` method added
 - **since**: `2.0` replaced messages with Translation-String solution t()
-- **since**: `3.0` 04.12.2018 removed IMAP-code, code & query optimizations
+- **since**: `3.0` `04.12.2018` removed IMAP-code, code & query optimizations
 - **global**: object $db Globales Class-Object mit allen MySQL-Methoden
 #### exec_aussperren()
 
@@ -632,13 +636,14 @@ User aussperren bis zu einem gewissen Zeitpunkt
 
 
 **See also**
-- [$_geaechtet]()
-- [\usersystem::logout()](\usersystem::logout())
-- [/actions/profil.php]()
+- [Logout-action is triggered through /actions/profil.php](https://github.com/zorgch/zorg-code/blob/master/www/actions/profil.php)
+**Uses**
+[\self::logout()](\self::logout())
 ##### Tags
 - **author**: IneX
 - **version**: `1.0` 
-- **since**: `1.0` 11.11.2018 method added, code adapted from /actions/profil.php
+- **since**: `1.0` `11.11.2018` method added, code adapted from /actions/profil.php
+- **var**: 
 - **global**: object $db Globales Class-Object mit allen MySQL-Methoden
 - **global**: array $_geaechtet Globales Array mit allen geächteten Usern
 #### exec_changeprofile()
@@ -651,14 +656,16 @@ Userprofil aktualisieren
 `public` `exec_changeprofile(int  $user_id, array  $data_array) : array`
 
 
-**See also**
-- [check_email(), $_geaechtet]()
+**Uses**
+[\check_email()](\check_email())
 ##### Tags
-- **author**: [z]biko, IneX
+- **author**: [z]biko
+- **author**: IneX
 - **version**: `3.0` 
 - **since**: `1.0` function added
-- **since**: `2.0` 02.10.2018 function improved to handle $_POST data dynamically
-- **since**: `3.0` 11.11.2018 function moved to usersystem()-Class
+- **since**: `2.0` `02.10.2018` function improved to handle $_POST data dynamically
+- **since**: `3.0` `11.11.2018` function moved to usersystem()-Class
+- **var**: 
 - **global**: object $db Globales Class-Object mit allen MySQL-Methoden
 - **global**: object $user Globales Class-Object mit den User-Methoden & Variablen
 - **global**: array $_geaechtet Globales Array mit allen User-IDs welche einen Force-Logout haben
@@ -672,14 +679,15 @@ Password change
 `public` `exec_newpassword(int  $user_id, string  $old_pass, string  $new_pass, string  $new_pass2) : array`
 
 
-**See also**
-- [\crypt_pw()](../\crypt_pw())
+**Uses**
+[\crypt_pw()](\crypt_pw())
 ##### Tags
-- **author**: [z]biko, IneX
+- **author**: [z]biko
+- **author**: IneX
 - **version**: `3.0` 
 - **since**: `1.0` function added
-- **since**: `2.0` 03.10.2018 function improved
-- **since**: `3.0` 11.11.2018 function moved to usersystem()-Class
+- **since**: `2.0` `03.10.2018` function improved
+- **since**: `3.0` `11.11.2018` function moved to usersystem()-Class
 - **global**: object $db Globales Class-Object mit allen MySQL-Methoden
 - **global**: object $user Globales Class-Object mit den User-Methoden & Variablen
 #### exec_uploadimage()
@@ -692,16 +700,17 @@ Userpic hochladen
 `public` `exec_uploadimage(int  $user_id, array|resource  $new_pic_files_array) : array`
 
 
-**See also**
-- [\createPic()](../\createPic())
+**Uses**
+[\createPic()](\createPic())
 ##### Tags
 - **TODO**: move this function to the usersystem()-Class
-- **author**: [z]biko, IneX
+- **author**: [z]biko
+- **author**: IneX
 - **version**: `4.0` 
 - **since**: `1.0` function added
 - **since**: `2.0` Userpic Archivierung eingebaut / IneX
-- **since**: `3.0` 03.10.2018 function fixed and modernized
-- **since**: `4.0` 11.11.2018 function moved to usersystem()-Class
+- **since**: `3.0` `03.10.2018` function fixed and modernized
+- **since**: `4.0` `11.11.2018` function moved to usersystem()-Class
 - **global**: object $db Globales Class-Object mit allen MySQL-Methoden
 #### exportGravatarImages()
 
@@ -715,13 +724,19 @@ Fetch &amp; save Gravatar Userpics to local Filecache
 
 **See also**
 - [](https://en.gravatar.com/site/implement/images/)
-- [SITE_PROTOCOL, USER_IMGPATH, USER_IMGSIZE_LARGE, USER_IMGSIZE_SMALL, USER_IMGEXTENSION]()
-- [cURLfetchUrl(), fileHash()]()
+**Uses**
+[\SITE_PROTOCOL](\SITE_PROTOCOL)
+[\USER_IMGPATH](\USER_IMGPATH)
+[\USER_IMGSIZE_LARGE](\USER_IMGSIZE_LARGE)
+[\USER_IMGSIZE_SMALL](\USER_IMGSIZE_SMALL)
+[\USER_IMGEXTENSION](\USER_IMGEXTENSION)
+[\cURLfetchUrl()](\cURLfetchUrl())
+[\fileHash()](\fileHash())
 ##### Tags
 - **author**: IneX
 - **version**: `2.0` 
-- **since**: `1.0` <inex> 11.07.2018 function added
-- **since**: `2.0` <inex> 13.08.2018 added md5 file hash check to compare files before downloading
+- **since**: `1.0` `11.07.2018` `inex` function added
+- **since**: `2.0` `13.08.2018` `inex` added md5 file hash check to compare files before downloading
 - **TODO**: wenn die self::id2useremail() Funktion gefixt ist (nicht nur eine response wenn E-Mail Notifications = true), dann Query ersetzen mit Methode
 - **global**: object $db Globales Class-Object mit allen MySQL-Methoden
 #### get_and_create_user_files_dir()
@@ -738,7 +753,7 @@ Check if User&#039;s /files/{$user_id}/ Directory exists, if not, create it
 ##### Tags
 - **author**: IneX
 - **version**: `1.0` 
-- **since**: `1.0` <inex> 27.01.2016 method added
+- **since**: `1.0` `27.01.2016` `inex` method added
 #### get_gravatar()
 
 Gravatar Userpic
@@ -749,15 +764,15 @@ Gravatar Userpic
 `public` `get_gravatar(string  $email, string  $s = 150, string  $d = &#039;404&#039;, string  $r = &#039;x&#039;) : string`
 
 
-**See also**
-- [\SITE_PROTOCOL](../\SITE_PROTOCOL)
+**Uses**
+[\SITE_PROTOCOL](\SITE_PROTOCOL)
 ##### Tags
 - **source**: 
 - **author**: IneX
 - **version**: `3.0` 
 - **since**: `1.0` <inex> 24.07.2014
-- **since**: `2.0` <inex> 11.01.2017 Fixed Gravatar-URL to https using SITE_PROTOCOL
-- **since**: `3.0` <inex> 16.07.2018 Removed possibility to return <img>-Tag
+- **since**: `2.0` `11.01.2017` `inex` Fixed Gravatar-URL to https using SITE_PROTOCOL
+- **since**: `3.0` `16.07.2018` `inex` Removed possibility to return <img>-Tag
 #### getFormFieldUserlist()
 
 Retrieve list of Users for Notification-Messages in Comments or Personal Messages
@@ -766,27 +781,22 @@ Retrieve list of Users for Notification-Messages in Comments or Personal Message
 * Inherited from [\usersystem](class-usersystem)
 
 `public` `getFormFieldUserlist(mixed  $name, mixed  $size, mixed  $users_selected, mixed  $tabindex = 10) : mixed`
-
+`deprecated` 
 
 ##### Tags
-- **DEPRECATED**: 
 - **author**: IneX
 - **date**: 26.12.2017
 - **TODO**: remove this function 'getFormFieldUserlist()' & make sure to remove all references in corresponding files pointing to it
 #### id2mailuser()
 
+ID zu Mail_Username
 
-
-
+> Wandelt eine User ID in IMAP-Mail_Username um
 * Inherited from [\usersystem](class-usersystem)
 
-`public` `id2mailuser(  $id) : string`
+`public` `id2mailuser(int  $id) : string`
+`deprecated` 
 
-
-##### Tags
-- **DEPRECATED**: ID zu Mail_Username
-
-Wandelt eine User ID in IMAP-Mail_Username um
 #### id2user()
 
 Convert ID to Username/Userpic
@@ -797,8 +807,8 @@ Convert ID to Username/Userpic
 `public` `id2user(int  $id, bool  $clantag = FALSE, bool  $pic = FALSE) : string|bool`
 
 
-**See also**
-- [\usersystem::userprofile_link()](\usersystem::userprofile_link())
+**Uses**
+[\self::userprofile_link()](\self::userprofile_link())
 ##### Tags
 - **author**: IneX
 - **version**: `5.0` 
@@ -808,7 +818,7 @@ Convert ID to Username/Userpic
 - **since**: `4.0` changed output to new function usersystem::userprofile_link()
 - **since**: `5.0` added better validation for $id & changed return to 'false' if $id doesn't exist
 - **TODO**: 20.07.2018 Find out & fix issue with Query failing on id=$id instead of id="$id"...
-- **global**: object	$db	Globales Class-Object mit allen MySQL-Methoden
+- **global**: object $db Globales Class-Object mit allen MySQL-Methoden
 #### id2useremail()
 
 ID zu User E-Mail
@@ -819,16 +829,16 @@ ID zu User E-Mail
 `public` `id2useremail(int  $id) : string|bool`
 
 
-**See also**
-- [\check_email()](../\check_email())
+**Uses**
+[\check_email()](\check_email())
 ##### Tags
 - **author**: IneX
 - **version**: `4.1` 
-- **since**: `1.0` <inex> 17.03.2018 method added
+- **since**: `1.0` `17.03.2018` `inex` method added
 - **since**: `2.0` added additional check for "email_notification=TRUE"
 - **since**: `3.0` updated method return values, added query try-catch
 - **since**: `4.0` removed check for "email_notification=TRUE" due to new Notifications() Class
-- **since**: `4.1` <inex> 05.12.2019 removed unneccessary try-catch
+- **since**: `4.1` `05.12.2019` `inex` removed unneccessary try-catch
 #### invalidate_session()
 
 Session &amp; Cookies invalidieren
@@ -842,7 +852,7 @@ Session &amp; Cookies invalidieren
 ##### Tags
 - **author**: IneX
 - **version**: `1.0` 
-- **since**: `1.0` <inex> 28.11.2018 method added
+- **since**: `1.0` `28.11.2018` `inex` method added
 #### is_lockedout()
 
 Überprüfen ob User ausgesperrt ist
@@ -853,12 +863,11 @@ Session &amp; Cookies invalidieren
 `public` `is_lockedout(int  $ausgesperrt_bis_timestamp) : bool`
 
 
-**See also**
-- [$_geaechtet]()
 ##### Tags
 - **author**: IneX
 - **version**: `1.0` 
-- **since**: `1.0` 14.11.2018 method added
+- **since**: `1.0` `14.11.2018` method added
+- **var**: 
 - **global**: array $_geaechtet Globales Array mit allen geächteten Usern
 #### is_loggedin()
 
@@ -874,7 +883,7 @@ Session &amp; Cookies invalidieren
 - **author**: IneX
 - **version**: `2.0` 
 - **since**: `1.0` method added
-- **since**: `2.0` 14.11.2018 method renamed from "islogged_in" => "is_loggedin"
+- **since**: `2.0` `14.11.2018` method renamed from "islogged_in" => "is_loggedin"
 #### ismobile()
 
 User Mobile Agent
@@ -893,12 +902,11 @@ Link zum Userprofil
 * Inherited from [\usersystem](class-usersystem)
 
 `public` `link_userpage(int  $user_id, bool  $pic = FALSE) : string`
+`deprecated` `>2.0` Ersetzt mit usersystem::userprofile_link()
 
-
-**See also**
-- [\usersystem::userprofile_link()](\usersystem::userprofile_link())
+**Uses**
+[\self::userprofile_link()](\self::userprofile_link())
 ##### Tags
-- **DEPRECATED**: 
 - **author**: milamber
 - **author**: IneX
 - **version**: `2.0` 
@@ -927,17 +935,22 @@ User Login
 
 
 **See also**
-- [ZORG_SESSION_ID, ZORG_COOKIE_SESSION, ZORG_COOKIE_USERID, ZORG_COOKIE_USERPW]()
 - [crypt_pw(), timestamp(), usersystem::invalidate_session()]()
-- [$login_error]()
+**Uses**
+[\ZORG_SESSION_ID](\ZORG_SESSION_ID)
+[\ZORG_COOKIE_SESSION](\ZORG_COOKIE_SESSION)
+[\ZORG_COOKIE_USERID](\ZORG_COOKIE_USERID)
+[\ZORG_COOKIE_USERPW](\ZORG_COOKIE_USERPW)
 ##### Tags
-- **author**: [z]biko, IneX
+- **author**: [z]biko
+- **author**: IneX
 - **version**: `4.1` 
 - **since**: `1.0` method added
-- **since**: `2.0` 12.11.2018 code & query optimizations
-- **since**: `3.0` 21.11.2018 Fixed redirect bei Login auf jeweils aktuelle Seite, nicht immer Home
-- **since**: `4.0` 10.12.2018 Improved Cookie-Settings (secure and stuff)
-- **since**: `4.1` 21.12.2018 Fixed redirect auf ursprüngliche Seite bei Cookie-Login ohne Session
+- **since**: `2.0` `12.11.2018` code & query optimizations
+- **since**: `3.0` `21.11.2018` Fixed redirect bei Login auf jeweils aktuelle Seite, nicht immer Home
+- **since**: `4.0` `10.12.2018` Improved Cookie-Settings (secure and stuff)
+- **since**: `4.1` `21.12.2018` Fixed redirect auf ursprüngliche Seite bei Cookie-Login ohne Session
+- **var**: 
 #### logout()
 
 User Logout
@@ -950,13 +963,15 @@ User Logout
 
 **See also**
 - [](https://stackoverflow.com/questions/686155/remove-a-cookie)
-- [\invalidate_session()](../\invalidate_session())
+**Uses**
+[\self::invalidate_session()](\self::invalidate_session())
 ##### Tags
-- **author**: [z]biko, IneX
+- **author**: [z]biko
+- **author**: IneX
 - **version**: `3.0` 
 - **since**: `1.0` method added
 - **since**: `2.0` fixed "If you put a date too far in the past, IE will bark and igores it, i.e. the value will not be removed"
-- **since**: `3.0` 21.11.2018 Fixed redirect bei Logout auf jeweils aktuelle Seite, nicht immer Home
+- **since**: `3.0` `21.11.2018` Fixed redirect bei Logout auf jeweils aktuelle Seite, nicht immer Home
 #### new_pass()
 
 Neues Passwort
@@ -968,16 +983,18 @@ Generiert ein Passwort für einen bestehenden User
 `public` `new_pass(string  $email) : string`
 
 
-**See also**
-- [usersystem::password_gen(), crypt_pw()]()
+**Uses**
+[\usersystem::password_gen()](\usersystem::password_gen())
+[\crypt_pw()](\crypt_pw())
+[\ZORG_EMAIL](\ZORG_EMAIL)
 ##### Tags
 - **version**: `4.1` 
 - **since**: `1.0` method added
 - **since**: `2.0` global strings added
-- **since**: `3.0` 17.10.2018 Fixed Bug #763: Passwort vergessen funktioniert nicht
-- **since**: `4.0` 21.10.2018 Code & DB-Query improvements
-- **since**: `4.1` 04.01.2019 Fixed handling $db->update() result, changed Error messages, added debugging-output on DEV
-- **global**: object	$db	Globales Class-Object mit allen MySQL-Methoden
+- **since**: `3.0` `17.10.2018` Fixed Bug #763: Passwort vergessen funktioniert nicht
+- **since**: `4.0` `21.10.2018` Code & DB-Query improvements
+- **since**: `4.1` `04.01.2019` Fixed handling $db->update() result, changed Error messages, added debugging-output on DEV
+- **global**: object $db Globales Class-Object mit allen MySQL-Methoden
 #### online_users()
 
 Online Users
@@ -989,14 +1006,13 @@ Gibt Online Users als HTML aus
 `public` `online_users(bool  $pic = FALSE) : string`
 
 
-**See also**
-- [\USER_TIMEOUT](../\USER_TIMEOUT)
-- [/js/zorg.js]()
+**Uses**
+[\USER_TIMEOUT](\USER_TIMEOUT)
 ##### Tags
 - **version**: `2.1` 
 - **since**: `1.0` Method added
 - **since**: `2.0` <inex> Code optimizations
-- **since**: `2.1` <inex> 17.04.2020 SQL Slow-Query optimization
+- **since**: `2.1` `17.04.2020` `inex` SQL Slow-Query optimization
 - **TODO**: HTML can be returned using new function usersystem::userpage_link()
 - **global**: object $db Globales Class-Object mit allen MySQL-Methoden
 #### password_gen()
@@ -1014,7 +1030,7 @@ Passwort-Generator
 - **author**: IneX
 - **version**: `2.0` 
 - **since**: `1.0` method added
-- **since**: `2.0` 04.01.2019 updated mechanism and form of generated passwords, not using $username string anymore
+- **since**: `2.0` `04.01.2019` updated mechanism and form of generated passwords, not using $username string anymore
 #### quote()
 
 User Quote (?)
@@ -1077,7 +1093,7 @@ Get User Telegram Chat-ID
 ##### Tags
 - **author**: IneX
 - **version**: `1.0` 
-- **since**: `1.0` <inex> 22.01.2017 method added
+- **since**: `1.0` `22.01.2017` `inex` method added
 #### userImage()
 
 Userpic Pfad
@@ -1088,13 +1104,13 @@ Userpic Pfad
 `public` `userImage(int  $userid, bool  $large = false) : string`
 
 
-**See also**
-- [\USER_IMGPATH](../\USER_IMGPATH)
-- [\USER_IMGPATH_PUBLIC](../\USER_IMGPATH_PUBLIC)
-- [\USER_IMGSIZE_SMALL](../\USER_IMGSIZE_SMALL)
-- [\USER_IMGSIZE_LARGE](../\USER_IMGSIZE_LARGE)
-- [\usersystem::checkimage()](\usersystem::checkimage())
-- [\usersystem::get_gravatar()](\usersystem::get_gravatar())
+**Uses**
+[\USER_IMGPATH](\USER_IMGPATH)
+[\USER_IMGPATH_PUBLIC](\USER_IMGPATH_PUBLIC)
+[\USER_IMGSIZE_SMALL](\USER_IMGSIZE_SMALL)
+[\USER_IMGSIZE_LARGE](\USER_IMGSIZE_LARGE)
+[\self::checkimage()](\self::checkimage())
+[\self::get_gravatar()](\self::get_gravatar())
 ##### Tags
 - **version**: `2.0` 
 - **since**: `1.0` Method added
@@ -1107,12 +1123,11 @@ Link zu einem Userprofil
 * Inherited from [\usersystem](class-usersystem)
 
 `public` `userpagelink(mixed  $userid, mixed  $clantag, mixed  $username) : mixed`
+`deprecated` Ersetzt mit usersystem::userprofile_link()
 
-
-**See also**
-- [\usersystem::userpage_link()](\usersystem::userpage_link())
+**Uses**
+[\self::userpage_link()](\self::userpage_link())
 ##### Tags
-- **DEPRECATED**: 
 - **TODO**: wird diese Methode usersystem::userpagelink() noch benötigt irgendwo? Sonst: raus!
 #### userpic()
 
@@ -1122,12 +1137,11 @@ Userpic (klein) ausgeben
 * Inherited from [\usersystem](class-usersystem)
 
 `public` `userpic(int  $id, bool  $displayName = FALSE) : string`
+`deprecated` 
 
-
-**See also**
-- [\usersystem::userprofile_link()](\usersystem::userprofile_link())
+**Uses**
+[\self::userprofile_link()](\self::userprofile_link())
 ##### Tags
-- **DEPRECATED**: 
 - **author**: IneX
 - **date**: 02.10.2009
 - **version**: `2.0` 
@@ -1153,13 +1167,14 @@ Show Userprofile for a User ID
 
 
 **See also**
-- [\usersystem::userImage()](\usersystem::userImage())
-- [\usersystem::id2user()](\usersystem::id2user())
-- [userprofile_link.tpl]()
+- [Template for output used is userprofile_link.tpl](https://github.com/zorgch/zorg-code/blob/master/www/templates/layout/partials/profile/userprofile_link.tpl)
+**Uses**
+[\usersystem::userImage()](\usersystem::userImage())
+[\usersystem::id2user()](\usersystem::id2user())
 ##### Tags
 - **author**: IneX
 - **version**: `1.0` 
-- **since**: `1.0` <inex> 05.07.2018 initial version (output from Smarty-Template)
+- **since**: `1.0` `05.07.2018` `inex` initial version (output from Smarty-Template)
 - **global**: object $smarty Globales Class-Object mit allen Smarty-Methoden
 
 

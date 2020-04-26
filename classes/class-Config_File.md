@@ -111,7 +111,8 @@ Constructs a new config file class.
 
 
 **Uses**
-[creates a PHP warning/error](\trigger_error())#### clear()
+[creates a PHP warning/error](\trigger_error())
+#### clear()
 
 Clear loaded config data for a certain file or all files.
 
@@ -152,7 +153,8 @@ Retrieves config info based on the key.
 
 
 **Uses**
-[retrieves information from config file and returns it](\get())#### get_section_names()
+[retrieves information from config file and returns it](\get())
+#### get_section_names()
 
 Get all section names from a loaded file.
 

@@ -10,21 +10,12 @@ Made into a class by <bbolli@ewanet.ch>, 2003-12-14
 #### Package
 \zorg\Layout
 #### author
-Matt <mattf@mail.com>, Bolli <bbolli@ewanet.ch>
+Matt <mattf@mail.com>
+Bolli <bbolli@ewanet.ch>
 #### version
 $Id: sunrise.inc.php 208 2004-05-08 17:12:27Z bb $
 #### date
 08.05.2004
-#### global
-array $user
-integer $suncalc
-integer $cur_time
-string $sun
-string $sunset
-string $sunrise
-string $country
-string $country_code
-integer $layouttype
 
 #### See also
 [](http://www.zend.com/codex.php?id=135&amp;single=1)

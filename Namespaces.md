@@ -80,8 +80,7 @@ For the second function, it&#039;s required to command exactly, what needs to be
 *Class for Notification handling*
 
 #### [OCR](class-OCR)
-*class OCR
-schrifterkennung aus bildern, welche mit php generiert wurden.*
+*OCR - Schrifterkennung aus Bildern*
 
 #### [peter](class-peter)
 *Peter Klasse*

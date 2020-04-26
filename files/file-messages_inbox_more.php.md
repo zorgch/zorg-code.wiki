@@ -9,8 +9,8 @@ IneX
 #### version
 `1.0` 
 #### global
-array $user Globales Array mit allen Uservariablen
-array $db Globales Array mit allen MySQL-Datenbankvariablen
+object $user Globales Array mit allen Uservariablen
+object $db Globales Array mit allen MySQL-Datenbankvariablen
 
 
 

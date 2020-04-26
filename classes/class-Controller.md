@@ -8,7 +8,7 @@
 
 
 #### Package
-zorg\MVC
+MVC\Controller
 
 
 

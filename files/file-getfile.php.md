@@ -15,11 +15,11 @@ IneX
 #### FIXME
 Refactore code according to gallery.readpic.php version 2.0
 #### param
-user-id from db
-filename
-file-id from db
+`Array` user-id from db
+`Array` filename
+`Array` file-id from db
 #### return
-
+`Array` 
 
 #### See also
 [](http://zorg.ch/files/1/Bild1.png)

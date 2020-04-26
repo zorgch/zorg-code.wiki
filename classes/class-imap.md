@@ -13,8 +13,8 @@ Default
 
 
 
-#### DEPRECATED
-* 
+#### deprecated
+* IMAP wird nicht mehr genutzt
 
 ### Overview
 
@@ -83,7 +83,7 @@ _No constants found_
 
 #### close()
 
-
+Schliesst die zugeh?rige IMAP Verbindung einer Klassen instanz
 
 
 * Inherited from [\imap](class-imap)
@@ -91,11 +91,9 @@ _No constants found_
 `public` `close() : void`
 
 
-##### Tags
-- **desc**: Schliesst die zugeh?rige IMAP Verbindung einer Klassen instanz
 #### deleteAllFlagged()
 
-
+Löscht alle zum l?schen gemerkte Mails einer imap instanz
 
 
 * Inherited from [\imap](class-imap)
@@ -103,11 +101,9 @@ _No constants found_
 `public` `deleteAllFlagged() : void`
 
 
-##### Tags
-- **desc**: L?scht alle zum l?schen gemerkte Mails einer imap instanz
 #### getMailboxStatus()
 
-
+Gibt den Status der Aktiven Mailbox zur?ck (Anzahl Messages, Ungelesen, Neu)
 
 
 * Inherited from [\imap](class-imap)
@@ -115,44 +111,36 @@ _No constants found_
 `public` `getMailboxStatus() : void`
 
 
-##### Tags
-- **desc**: Gibt den Status der Aktiven Mailbox zur?ck (Anzahl Messages, Ungelesen, Neu)
 #### getMails()
 
-
+Schreibt sämtliche Mailheader einer Mailbox in imap::data
 
 
 * Inherited from [\imap](class-imap)
 
-`public` `getMails(  $oder) : void`
+`public` `getMails(int  $oder) : void`
 
 
-##### Tags
-- **desc**: Schreibt s?mtliche Mailheader einer Mailbox in imap::data
 #### getMessage()
 
-
+Schreibt ein Mail einer aktiven Mailbox in imap::data, wobei $uid die Message ID ist
 
 
 * Inherited from [\imap](class-imap)
 
-`public` `getMessage(  $uid) : void`
+`public` `getMessage(int  $uid) : void`
 
 
-##### Tags
-- **desc**: Schreibt ein Mail einer aktiven Mailbox in imap::data, wobei $uid die Message ID ist
 #### imap()
 
-
+Klassenkonstruktor, erstellt eine Verbindung zu einer Mailbox
 
 
 * Inherited from [\imap](class-imap)
 
-`public` `imap(  $user,   $pw) : \imap`
+`public` `imap(string  $user, string  $pw) : \imap`
 
 
-##### Tags
-- **desc**: Klassenkonstruktor, erstellt eine Verbindung zu einer Mailbox
 #### sendMail()
 
 
@@ -165,16 +153,14 @@ _No constants found_
 
 #### setFlag()
 
-
+Setzt IMAP Flags auf eine Message
 
 
 * Inherited from [\imap](class-imap)
 
-`public` `setFlag(  $uid,   $flag) : void`
+`public` `setFlag(int  $uid, int  $flag) : void`
 
 
-##### Tags
-- **desc**: Setzt IMAP Flags auf eine Message
 
 
 
