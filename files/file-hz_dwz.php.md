@@ -7,8 +7,8 @@ DWZ Punkte aller Spieler über alle Hz Games force-updaten
 #### version
 `1.1` 
 #### since
-`1.0` <biko> File added
-`1.1` `11.09.2019` `inex` code updates
+`1.0` `[z]biko` File added
+`1.1` `11.09.2019` `IneX` code updates
 #### uses
 
 

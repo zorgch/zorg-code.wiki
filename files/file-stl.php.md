@@ -3,7 +3,7 @@ Shoot The Lamber ist ein Schiffchen-Versenken-Klon im Multiplayer-Modus
 #### Package
 \zorg\Games\STL
 #### author
-Milamber
+[z]milamber
 #### version
 `1.0` 
 

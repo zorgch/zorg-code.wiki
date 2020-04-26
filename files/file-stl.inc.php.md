@@ -56,7 +56,7 @@ datum an dem der spieler das torpedo geschossen hat.
 #### Package
 \zorg\Games\STL
 #### author
-Milamber
+[z]milamber
 
 
 

@@ -14,7 +14,8 @@ zorg\Forum
 
 
 #### author
-* [z]milamber, IneX
+* [z]milamber
+* IneX
 #### version
 * `1.0` 
 
@@ -86,7 +87,7 @@ Get count of total comments per Thread
 ##### Tags
 - **version**: `1.1` 
 - **since**: `1.0` method added
-- **since**: `1.1` `29.08.2019` `inex` try-catch didn't catch a failed mysql-query, changed it therefore
+- **since**: `1.1` `29.08.2019` `IneX` try-catch didn't catch a failed mysql-query, changed it therefore
 - **global**: object $db Globales Class-Object mit allen MySQL-Methoden
 #### getNumUnread()
 

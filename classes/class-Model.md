@@ -101,7 +101,7 @@ Assign Model to $smarty Object
 
 ##### Tags
 - **version**: `1.0` 
-- **since**: `1.0` `29.08.2019` `inex` method added
+- **since**: `1.0` `29.08.2019` `IneX` method added
 
 
 

@@ -549,10 +549,10 @@ Klassen Konstruktor
 - **author**: IneX
 - **version**: `4.1` 
 - **since**: `1.0` method added
-- **since**: `2.0` `20.11.2018` `inex` code & query optimizations, updated Cookie & Session info taken from config.inc.php
-- **since**: `3.0` `27.11.2018` `inex` refactored User-Object instantiation if $_SESSION[user_id] is missing but Session-Cookie is there
-- **since**: `4.0` `10.12.2018` `inex` adjusted reading the Autologin-Cookies (cannot be dependent on the Session-Cookie, doh!)
-- **since**: `4.1` `02.11.2019` `inex` fixed ENUM("0")-Values from User DB-Record wrongfully set=true instead of =false
+- **since**: `2.0` `20.11.2018` `IneX` code & query optimizations, updated Cookie & Session info taken from config.inc.php
+- **since**: `3.0` `27.11.2018` `IneX` refactored User-Object instantiation if $_SESSION[user_id] is missing but Session-Cookie is there
+- **since**: `4.0` `10.12.2018` `IneX` adjusted reading the Autologin-Cookies (cannot be dependent on the Session-Cookie, doh!)
+- **since**: `4.1` `02.11.2019` `IneX` fixed ENUM("0")-Values from User DB-Record wrongfully set=true instead of =false
 #### activate_user()
 
 User aktivieren
@@ -567,7 +567,7 @@ Aktiviert einen Useraccount mittels Regcode
 ##### Tags
 - **version**: `2.0` 
 - **since**: `1.0` Method added
-- **since**: `2.0` `07.12.2019` `inex` Fixed $regcode check and response for profil.php
+- **since**: `2.0` `07.12.2019` `IneX` Fixed $regcode check and response for profil.php
 - **var**: `Array` String to store any Error message for later output
 - **global**: object $db Globales Class-Object mit allen MySQL-Methoden
 #### cacheGravatarImages()
@@ -583,7 +583,7 @@ Fetch Gravatar images for Userlist
 ##### Tags
 - **author**: IneX
 - **version**: `1.0` 
-- **since**: `1.0` `12.07.2018` `inex` function added
+- **since**: `1.0` `12.07.2018` `IneX` function added
 - **global**: object $db Globales Class-Object mit allen MySQL-Methoden
 #### checkimage()
 
@@ -603,9 +603,9 @@ Userpic prüfen
 - **author**: IneX
 - **version**: `3.1` 
 - **since**: `1.0` Method added
-- **since**: `2.0` `11.07.2018` `inex` added check for locally cached Gravatar, replaced 'file_exists' with 'stream_resolve_include_path'
-- **since**: `3.0` `16.07.2018` `inex` Method now returns path to userpic (or queried Gravatar result) as string, instead of true.
-- **since**: `3.1` `18.04.2020` `inex` replaced 'stream_resolve_include_path' with more performant 'is_file' (https://stackoverflow.com/a/19589043/5750030)
+- **since**: `2.0` `11.07.2018` `IneX` added check for locally cached Gravatar, replaced 'file_exists' with 'stream_resolve_include_path'
+- **since**: `3.0` `16.07.2018` `IneX` Method now returns path to userpic (or queried Gravatar result) as string, instead of true.
+- **since**: `3.1` `18.04.2020` `IneX` replaced 'stream_resolve_include_path' with more performant 'is_file' (https://stackoverflow.com/a/19589043/5750030)
 #### create_newuser()
 
 Benutzer erstellen
@@ -735,8 +735,8 @@ Fetch &amp; save Gravatar Userpics to local Filecache
 ##### Tags
 - **author**: IneX
 - **version**: `2.0` 
-- **since**: `1.0` `11.07.2018` `inex` function added
-- **since**: `2.0` `13.08.2018` `inex` added md5 file hash check to compare files before downloading
+- **since**: `1.0` `11.07.2018` `IneX` function added
+- **since**: `2.0` `13.08.2018` `IneX` added md5 file hash check to compare files before downloading
 - **TODO**: wenn die self::id2useremail() Funktion gefixt ist (nicht nur eine response wenn E-Mail Notifications = true), dann Query ersetzen mit Methode
 - **global**: object $db Globales Class-Object mit allen MySQL-Methoden
 #### get_and_create_user_files_dir()
@@ -753,7 +753,7 @@ Check if User&#039;s /files/{$user_id}/ Directory exists, if not, create it
 ##### Tags
 - **author**: IneX
 - **version**: `1.0` 
-- **since**: `1.0` `27.01.2016` `inex` method added
+- **since**: `1.0` `27.01.2016` `IneX` method added
 #### get_gravatar()
 
 Gravatar Userpic
@@ -770,9 +770,9 @@ Gravatar Userpic
 - **source**: 
 - **author**: IneX
 - **version**: `3.0` 
-- **since**: `1.0` <inex> 24.07.2014
-- **since**: `2.0` `11.01.2017` `inex` Fixed Gravatar-URL to https using SITE_PROTOCOL
-- **since**: `3.0` `16.07.2018` `inex` Removed possibility to return <img>-Tag
+- **since**: `1.0` `IneX` 24.07.2014
+- **since**: `2.0` `11.01.2017` `IneX` Fixed Gravatar-URL to https using SITE_PROTOCOL
+- **since**: `3.0` `16.07.2018` `IneX` Removed possibility to return `img`-Tag
 #### getFormFieldUserlist()
 
 Retrieve list of Users for Notification-Messages in Comments or Personal Messages
@@ -834,11 +834,11 @@ ID zu User E-Mail
 ##### Tags
 - **author**: IneX
 - **version**: `4.1` 
-- **since**: `1.0` `17.03.2018` `inex` method added
+- **since**: `1.0` `17.03.2018` `IneX` method added
 - **since**: `2.0` added additional check for "email_notification=TRUE"
 - **since**: `3.0` updated method return values, added query try-catch
 - **since**: `4.0` removed check for "email_notification=TRUE" due to new Notifications() Class
-- **since**: `4.1` `05.12.2019` `inex` removed unneccessary try-catch
+- **since**: `4.1` `05.12.2019` `IneX` removed unneccessary try-catch
 #### invalidate_session()
 
 Session &amp; Cookies invalidieren
@@ -852,7 +852,7 @@ Session &amp; Cookies invalidieren
 ##### Tags
 - **author**: IneX
 - **version**: `1.0` 
-- **since**: `1.0` `28.11.2018` `inex` method added
+- **since**: `1.0` `28.11.2018` `IneX` method added
 #### is_lockedout()
 
 Überprüfen ob User ausgesperrt ist
@@ -907,7 +907,7 @@ Link zum Userprofil
 **Uses**
 [\self::userprofile_link()](\self::userprofile_link())
 ##### Tags
-- **author**: milamber
+- **author**: [z]milamber
 - **author**: IneX
 - **version**: `2.0` 
 - **since**: `1.0` initial version
@@ -1011,8 +1011,8 @@ Gibt Online Users als HTML aus
 ##### Tags
 - **version**: `2.1` 
 - **since**: `1.0` Method added
-- **since**: `2.0` <inex> Code optimizations
-- **since**: `2.1` `17.04.2020` `inex` SQL Slow-Query optimization
+- **since**: `2.0` `IneX` Code optimizations
+- **since**: `2.1` `17.04.2020` `IneX` SQL Slow-Query optimization
 - **TODO**: HTML can be returned using new function usersystem::userpage_link()
 - **global**: object $db Globales Class-Object mit allen MySQL-Methoden
 #### password_gen()
@@ -1037,12 +1037,13 @@ User Quote (?)
 
 > Gibt ein random Quote zurück.
 Falls mit user_id wird es ein quote dieses users sein<br><br>
-<b>Milamber: Warum ist dies nicht im quotes.inc.php? Und wir brauchen das nicht mal?!</b>
 * Inherited from [\usersystem](class-usersystem)
 
 `public` `quote(  $user_id) : string`
 
 
+##### Tags
+- **TODO**: @[z]milamber: Warum ist dies nicht im quotes.inc.php? Und wir brauchen das nicht mal?!</b>
 #### regcode_gen()
 
 Registrationscode generieren
@@ -1093,7 +1094,7 @@ Get User Telegram Chat-ID
 ##### Tags
 - **author**: IneX
 - **version**: `1.0` 
-- **since**: `1.0` `22.01.2017` `inex` method added
+- **since**: `1.0` `22.01.2017` `IneX` method added
 #### userImage()
 
 Userpic Pfad
@@ -1114,7 +1115,7 @@ Userpic Pfad
 ##### Tags
 - **version**: `2.0` 
 - **since**: `1.0` Method added
-- **since**: `2.0` <inex> Check & load cached Gravatar, optimized if-else
+- **since**: `2.0` `IneX` Check & load cached Gravatar, optimized if-else
 #### userpagelink()
 
 Link zu einem Userprofil
@@ -1174,7 +1175,7 @@ Show Userprofile for a User ID
 ##### Tags
 - **author**: IneX
 - **version**: `1.0` 
-- **since**: `1.0` `05.07.2018` `inex` initial version (output from Smarty-Template)
+- **since**: `1.0` `05.07.2018` `IneX` initial version (output from Smarty-Template)
 - **global**: object $smarty Globales Class-Object mit allen Smarty-Methoden
 
 

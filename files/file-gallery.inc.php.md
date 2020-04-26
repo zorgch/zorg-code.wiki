@@ -9,7 +9,7 @@ Beinhaltet alle Funktionen der Gallery.
 #### since
 `1.0` File & functions added
 `2.0` Added code documentations, polished & optimized various functions
-`3.0` `09.08.2018` `inex` Refactored picPath() & createPic(), added APOD specific specials
+`3.0` `09.08.2018` `IneX` Refactored picPath() & createPic(), added APOD specific specials
 #### TODO
 MyPic-Markierung von Bildern
 Wasserzeichen(?)

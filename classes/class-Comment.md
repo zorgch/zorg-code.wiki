@@ -219,8 +219,8 @@ Schnipsel/Auszug eines Kommentars holen.
 [\t()](\t())
 ##### Tags
 - **version**: `1.1` 
-- **since**: `1.0` `19.08.2019` `inex` method added
-- **since**: `1.1` `15.01.2019` `inex` enhanced to also remove Smarty curly brackets { and }
+- **since**: `1.0` `19.08.2019` `IneX` method added
+- **since**: `1.1` `15.01.2019` `IneX` enhanced to also remove Smarty curly brackets { and }
 #### getThreadid()
 
 Holt den Thread-Id eines Posts oder Threads.
@@ -248,9 +248,9 @@ Den Titel eines Kommentars holen.
 - **author**: [z]biko
 - **author**: IneX
 - **version**: `2.1` 
-- **since**: `1.0` <biko> method added
-- **since**: `2.0` `24.09.2018` `inex` method uses now text_width() util-function
-- **since**: `2.1` `15.01.2019` `inex` enhanced to also remove Smarty curly brackets { and }
+- **since**: `1.0` `[z]biko` method added
+- **since**: `2.0` `24.09.2018` `IneX` method uses now text_width() util-function
+- **since**: `2.1` `15.01.2019` `IneX` enhanced to also remove Smarty curly brackets { and }
 #### highliteKeyword()
 
 
@@ -306,11 +306,11 @@ Post Comment to Board
 
 ##### Tags
 - **version**: `3.2` 
-- **since**: `1.0` <biko> method added
-- **since**: `2.0` <inex> added Activities
-- **since**: `3.0` <inex> various code optimizations, new notification class used
-- **since**: `3.1` <inex> minor code optimizations, changed Forum Activity-Notification only if new Forum-Thread
-- **since**: `3.2` `27.09.2019` `inex` changed INSERT to use $db->insert()
+- **since**: `1.0` `[z]biko` method added
+- **since**: `2.0` `IneX` added Activities
+- **since**: `3.0` `IneX` various code optimizations, new notification class used
+- **since**: `3.1` `IneX` minor code optimizations, changed Forum Activity-Notification only if new Forum-Thread
+- **since**: `3.2` `27.09.2019` `IneX` changed INSERT to use $db->insert()
 - **global**: object $db Globales Class-Object mit allen MySQL-Methoden
 - **global**: object $user Globales Class-Object mit den User-Methoden & Variablen
 - **global**: object $notification Globales Class-Object mit allen Notification-Methoden

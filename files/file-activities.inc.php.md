@@ -16,7 +16,7 @@ Diese Klasee benutzt folgende Tabellen aus der DB:
 #### TODO
 make Activities a Global Class-Object!
 Acitivities-String nicht mehr parsed in die DB-speichern, sondern nur die String-Referenz
-Change saved Acitivies-Strings in DB to be sprintf() compatible, e.g.: "sprintf('%s<br/><br/><a href="%s%s">%s</a>", 'hat ein neues Hunting z Spiel auf der Karte cruiser city 2 er&ouml;ffnet.', 'https://zorg.local', '/smarty.php?tpl=103&amp;game=728')" - but save only placeholder-reference to strings.array.php & activity_area = strings.array.php[type]. Add fallback for existing Activities-Strings - or do a DB-Cleanup of the old hardcoded Strings.
+Change saved Acitivies-Strings in DB to be sprintf() compatible, e.g.: "`sprintf('%s<br/><br/><a href="%s%s">%s</a>`", 'hat ein neues Hunting z Spiel auf der Karte cruiser city 2 er&ouml;ffnet.', 'https://zorg.local', '/smarty.php?tpl=103&amp;game=728')" - but save only placeholder-reference to strings.array.php & activity_area = strings.array.php[type]. Add fallback for existing Activities-Strings - or do a DB-Cleanup of the old hardcoded Strings.
 
 
 

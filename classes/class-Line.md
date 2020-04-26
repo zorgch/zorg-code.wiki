@@ -35,9 +35,9 @@ zorg\Vendor
 #### version
 * `2.0` 
 #### since
-* `1.0` <cylander> File added
-* `1.5` <cylander> zorg customizing
-* `2.0` <inex> Fixed __construct, added Jahreszahlen
+* `1.0` `[z]cylander` File added
+* `1.5` `[z]cylander` zorg customizing
+* `2.0` `IneX` Fixed __construct, added Jahreszahlen
 
 ### Overview
 
@@ -164,8 +164,8 @@ _No constants found_
 
 ##### Tags
 - **version**: `2.0` 
-- **since**: `1.0` <ashish> Original Method
-- **since**: `2.0` `09.12.2019` `inex` Fixed Class constructor from "function Line()" => __construct(), added option to pass imgage width & height
+- **since**: `1.0` `ashish` Original Method
+- **since**: `2.0` `09.12.2019` `IneX` Fixed Class constructor from "function Line()" => __construct(), added option to pass imgage width & height
 #### AddValue()
 
 
@@ -298,10 +298,10 @@ Spit out the graph
 
 ##### Tags
 - **version**: `3.0` 
-- **since**: `1.0` <ashish> Original Method
-- **since**: `2.0` <cylander> zorg customizing, disabled some defaults
-- **since**: `2.5` <cylander> added option for 2nd x-axis label bar (Jahreszahlen)
-- **since**: `3.0` `09.12.2019` `inex` Enabled 2nd x-axis label by [z]cylander, some Styling improvement
+- **since**: `1.0` `ashish` Original Method
+- **since**: `2.0` `[z]cylander` zorg customizing, disabled some defaults
+- **since**: `2.5` `[z]cylander` added option for 2nd x-axis label bar (Jahreszahlen)
+- **since**: `3.0` `09.12.2019` `IneX` Enabled 2nd x-axis label by [z]cylander, some Styling improvement
 
 
 

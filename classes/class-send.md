@@ -101,7 +101,7 @@ Cleanup Message for Telegram Messenger Notification
 - **date**: 25.05.2018
 - **version**: `3.0` 
 - **since**: `1.0` initial function
-- **since**: `2.0` line breaks are possible using encoded "\n" - won't strip those anymore. Added missing allowed <strong> & <em>.
+- **since**: `2.0` line breaks are possible using encoded "\n" - won't strip those anymore. Added missing allowed `strong` & <em>.
 - **since**: `3.0` 22.10.2018 changed strip_html() to remove_html(), changed order of cleanup, removed valid HTML-Tags due to issue with nested tags
 #### gallery()
 
@@ -143,8 +143,8 @@ Example: <a href="tg://user?id=123456789">inline mention of a user</a>
 - **author**: IneX
 - **date**: 25.05.2018
 - **version**: `1.1` 
-- **since**: `1.0` <inex> 25.05.2018 Method added
-- **since**: `1.1` <inex> 18.04.2020 Code optimization and migration to mysqli_
+- **since**: `1.0` `IneX` 25.05.2018 Method added
+- **since**: `1.1` `IneX` 18.04.2020 Code optimization and migration to mysqli_
 - **TODO**: Database column "telegram_user_id" must be added first, for this to work
 - **TODO**: probably it's more common that a userNAME is passed? => needs usersystem::user2id()
 - **global**: object	$db 	Globales Class-Object mit allen MySQL-Methoden

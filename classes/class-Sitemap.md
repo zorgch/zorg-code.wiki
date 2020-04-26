@@ -97,7 +97,7 @@ Class Constructor
 
 ##### Tags
 - **version**: `1.0` 
-- **since**: `1.0` `07.12.2019` `inex` method added
+- **since**: `1.0` `07.12.2019` `IneX` method added
 #### assign_model_to_smarty()
 
 Assign Model to $smarty Object
@@ -110,7 +110,7 @@ Assign Model to $smarty Object
 
 ##### Tags
 - **version**: `1.0` 
-- **since**: `1.0` `29.08.2019` `inex` method added
+- **since**: `1.0` `29.08.2019` `IneX` method added
 #### load_apods()
 
 APOD Bilder Liste
@@ -123,7 +123,7 @@ APOD Bilder Liste
 
 ##### Tags
 - **version**: `1.0` 
-- **since**: `1.0` `07.12.2019` `inex` method added
+- **since**: `1.0` `07.12.2019` `IneX` method added
 #### load_books()
 
 Books Liste
@@ -136,7 +136,7 @@ Books Liste
 
 ##### Tags
 - **version**: `1.0` 
-- **since**: `1.0` `07.12.2019` `inex` method added
+- **since**: `1.0` `07.12.2019` `IneX` method added
 #### load_bugs()
 
 Bugliste
@@ -149,7 +149,7 @@ Bugliste
 
 ##### Tags
 - **version**: `1.0` 
-- **since**: `1.0` `07.12.2019` `inex` method added
+- **since**: `1.0` `07.12.2019` `IneX` method added
 #### load_events()
 
 Eventliste
@@ -162,7 +162,7 @@ Eventliste
 
 ##### Tags
 - **version**: `1.0` 
-- **since**: `1.0` `07.12.2019` `inex` method added
+- **since**: `1.0` `07.12.2019` `IneX` method added
 #### load_files()
 
 Liste von User-Files
@@ -175,7 +175,7 @@ Liste von User-Files
 
 ##### Tags
 - **version**: `1.0` 
-- **since**: `1.0` `19.12.2019` `inex` method added
+- **since**: `1.0` `19.12.2019` `IneX` method added
 #### load_galleries()
 
 Bildergalerien
@@ -188,7 +188,7 @@ Bildergalerien
 
 ##### Tags
 - **version**: `1.0` 
-- **since**: `1.0` `07.12.2019` `inex` method added
+- **since**: `1.0` `07.12.2019` `IneX` method added
 #### load_pages()
 
 Liste von Pages
@@ -201,7 +201,7 @@ Liste von Pages
 
 ##### Tags
 - **version**: `1.0` 
-- **since**: `1.0` `07.12.2019` `inex` method added
+- **since**: `1.0` `07.12.2019` `IneX` method added
 #### load_recipies()
 
 Rezepte Liste
@@ -214,7 +214,7 @@ Rezepte Liste
 
 ##### Tags
 - **version**: `1.0` 
-- **since**: `1.0` `07.12.2019` `inex` method added
+- **since**: `1.0` `07.12.2019` `IneX` method added
 #### load_tauschartikel()
 
 Tauschartikel Liste
@@ -227,7 +227,7 @@ Tauschartikel Liste
 
 ##### Tags
 - **version**: `1.0` 
-- **since**: `1.0` `07.12.2019` `inex` method added
+- **since**: `1.0` `07.12.2019` `IneX` method added
 #### load_templates()
 
 Templateliste
@@ -240,7 +240,7 @@ Templateliste
 
 ##### Tags
 - **version**: `1.0` 
-- **since**: `1.0` `07.12.2019` `inex` method added
+- **since**: `1.0` `07.12.2019` `IneX` method added
 #### load_threads()
 
 Forum Threads Liste
@@ -253,7 +253,7 @@ Forum Threads Liste
 
 ##### Tags
 - **version**: `1.0` 
-- **since**: `1.0` `07.12.2019` `inex` method added
+- **since**: `1.0` `07.12.2019` `IneX` method added
 #### load_users()
 
 Userprofil Liste
@@ -266,7 +266,7 @@ Userprofil Liste
 
 ##### Tags
 - **version**: `1.0` 
-- **since**: `1.0` `07.12.2019` `inex` method added
+- **since**: `1.0` `07.12.2019` `IneX` method added
 #### load_wetten()
 
 Liste der Wetten
@@ -279,7 +279,7 @@ Liste der Wetten
 
 ##### Tags
 - **version**: `1.0` 
-- **since**: `1.0` `07.12.2019` `inex` method added
+- **since**: `1.0` `07.12.2019` `IneX` method added
 
 
 

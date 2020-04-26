@@ -18,7 +18,7 @@ zorg\Usersystem
 #### version
 * `1.0` 
 #### since
-* `1.0` <inex> 21.10.2018 Class added
+* `1.0` `21.10.2018` `IneX` Class added
 
 ### Overview
 
@@ -47,9 +47,9 @@ Check if a User&#039;s Notification type setting is set to TRUE
 
 ##### Tags
 - **author**: IneX
-- **since**: `1.0` 
-- **version**: `1.0` <inex> 04.10.2018 method added
-- **version**: `2.0` <inex> 21.10.2018 method moved from class usersystem() to class Notification()
+- **version**: `2.0` 
+- **since**: `1.0` `04.10.2018` `IneX` method added
+- **since**: `2.0` `21.10.2018` `IneX` method moved from class usersystem() to class Notification()
 - **global**: object $db Globales Class-Object mit allen MySQL-Methoden
 #### get()
 
@@ -64,7 +64,7 @@ Get a User&#039;s ENABLED Notification types
 ##### Tags
 - **author**: IneX
 - **since**: `1.0` 
-- **version**: `1.0` <inex> 21.10.2018 method added
+- **since**: `1.0` `21.10.2018` `IneX` method added
 - **var**: `Array` Array-Reference to Default Notification Settings
 - **var**: `Array` Array-Reference with Notifications Types
 - **global**: object $db Globales Class-Object mit allen MySQL-Methoden
@@ -83,7 +83,7 @@ Schickt eine Notification an einen User über die aktivierten Kanäle
 ##### Tags
 - **author**: IneX
 - **version**: `1.0` 
-- **since**: `1.0` <inex> 21.10.2018 method added
+- **since**: `1.0` `21.10.2018` `IneX` method added
 - **global**: object $user Globales Class-Object mit den User-Methoden & Variablen
 - **global**: object $telegram Globales Class-Object mit den Telegram-Methoden
 #### sendEmailNotification()
@@ -99,8 +99,8 @@ E-Mail Hinweis über neue Nachricht senden
 ##### Tags
 - **author**: IneX
 - **version**: `2.0` 
-- **version**: `2.0` <inex> 21.10.2018 method moved from class Messagesystem() to class Notification()
-- **since**: `1.0` `15.05.2009` `inex` method added
+- **since**: `1.0` `15.05.2009` `IneX` method added
+- **since**: `2.0` `21.10.2018` `IneX` method moved from class Messagesystem() to class Notification()
 - **global**: object	$db				Globales Class-Object mit allen MySQL-Methoden
 - **global**: object	$user			Globales Class-Object mit den User-Methoden & Variablen
 

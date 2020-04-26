@@ -107,7 +107,7 @@ Assign Model to $smarty Object
 
 ##### Tags
 - **version**: `1.0` 
-- **since**: `1.0` `29.08.2019` `inex` method added
+- **since**: `1.0` `29.08.2019` `IneX` method added
 #### setAlbumId()
 
 
@@ -120,7 +120,7 @@ Assign Model to $smarty Object
 
 ##### Tags
 - **version**: `1.0` 
-- **since**: `1.0` `29.08.2019` `inex` method added
+- **since**: `1.0` `29.08.2019` `IneX` method added
 #### showAlbum()
 
 
@@ -133,7 +133,7 @@ Assign Model to $smarty Object
 
 ##### Tags
 - **version**: `1.0` 
-- **since**: `1.0` `29.08.2019` `inex` method added
+- **since**: `1.0` `29.08.2019` `IneX` method added
 #### showAlbumedit()
 
 
@@ -146,7 +146,7 @@ Assign Model to $smarty Object
 
 ##### Tags
 - **version**: `1.0` 
-- **since**: `1.0` `29.08.2019` `inex` method added
+- **since**: `1.0` `29.08.2019` `IneX` method added
 #### showFacetagging()
 
 
@@ -159,7 +159,7 @@ Assign Model to $smarty Object
 
 ##### Tags
 - **version**: `1.0` 
-- **since**: `1.0` `15.12.2019` `inex` method added
+- **since**: `1.0` `15.12.2019` `IneX` method added
 - **var**: `Array` Smarty Class-Object
 #### showOverview()
 
@@ -173,7 +173,7 @@ Assign Model to $smarty Object
 
 ##### Tags
 - **version**: `1.0` 
-- **since**: `1.0` `29.08.2019` `inex` method added
+- **since**: `1.0` `29.08.2019` `IneX` method added
 #### showPic()
 
 
@@ -186,7 +186,7 @@ Assign Model to $smarty Object
 
 ##### Tags
 - **version**: `1.0` 
-- **since**: `1.0` `29.08.2019` `inex` method added
+- **since**: `1.0` `29.08.2019` `IneX` method added
 
 
 

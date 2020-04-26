@@ -167,7 +167,7 @@ Example URL: http://maps.googleapis.com/maps/api/staticmap?size=640x480&amp;scal
 - **author**: IneX
 - **version**: `2.0` 
 - **since**: `1.0` method added
-- **since**: `2.0` `27.08.2019` `inex` included and added GOOGLE_API_KEY, maps.googleapis.com url and parameter adjustments
+- **since**: `2.0` `27.08.2019` `IneX` included and added GOOGLE_API_KEY, maps.googleapis.com url and parameter adjustments
 #### saveBug()
 
 Save Bug
@@ -216,7 +216,7 @@ Saves an uploaded image file into the user&#039;s file directory
 - **author**: IneX
 - **version**: `2.0` 
 - **since**: `1.0` method added
-- **since**: `2.0` `27.08.2019` `inex` Added Telegram Notification
+- **since**: `2.0` `27.08.2019` `IneX` Added Telegram Notification
 - **var**:  Object, active SQL-Connection
 #### saveImageThumbnail()
 

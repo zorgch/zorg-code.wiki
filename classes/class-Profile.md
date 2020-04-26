@@ -107,7 +107,7 @@ Assign Model to $smarty Object
 
 ##### Tags
 - **version**: `1.0` 
-- **since**: `1.0` `29.08.2019` `inex` method added
+- **since**: `1.0` `29.08.2019` `IneX` method added
 #### showActivation()
 
 
@@ -120,7 +120,7 @@ Assign Model to $smarty Object
 
 ##### Tags
 - **version**: `1.0` 
-- **since**: `1.0` `29.08.2019` `inex` method added
+- **since**: `1.0` `29.08.2019` `IneX` method added
 #### showLogin()
 
 
@@ -133,7 +133,7 @@ Assign Model to $smarty Object
 
 ##### Tags
 - **version**: `1.0` 
-- **since**: `1.0` `29.08.2019` `inex` method added
+- **since**: `1.0` `29.08.2019` `IneX` method added
 #### showOtherprofile()
 
 
@@ -146,7 +146,7 @@ Assign Model to $smarty Object
 
 ##### Tags
 - **version**: `1.0` 
-- **since**: `1.0` `29.08.2019` `inex` method added
+- **since**: `1.0` `29.08.2019` `IneX` method added
 #### showOverview()
 
 
@@ -159,7 +159,7 @@ Assign Model to $smarty Object
 
 ##### Tags
 - **version**: `1.0` 
-- **since**: `1.0` `29.08.2019` `inex` method added
+- **since**: `1.0` `29.08.2019` `IneX` method added
 #### showProfileupdate()
 
 
@@ -172,7 +172,7 @@ Assign Model to $smarty Object
 
 ##### Tags
 - **version**: `1.0` 
-- **since**: `1.0` `29.08.2019` `inex` method added
+- **since**: `1.0` `29.08.2019` `IneX` method added
 #### showUnknownuser()
 
 
@@ -185,7 +185,7 @@ Assign Model to $smarty Object
 
 ##### Tags
 - **version**: `1.0` 
-- **since**: `1.0` `29.08.2019` `inex` method added
+- **since**: `1.0` `29.08.2019` `IneX` method added
 #### showUserprofile()
 
 
@@ -198,7 +198,7 @@ Assign Model to $smarty Object
 
 ##### Tags
 - **version**: `1.0` 
-- **since**: `1.0` `29.08.2019` `inex` method added
+- **since**: `1.0` `29.08.2019` `IneX` method added
 
 
 

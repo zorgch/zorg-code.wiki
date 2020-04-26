@@ -104,7 +104,7 @@ MySQL DB Verbindungsaufbau
 
 ##### Tags
 - **version**: `3.0` 
-- **since**: `3.0` `10.11.2017` `inex` method code optimized
+- **since**: `3.0` `10.11.2017` `IneX` method code optimized
 - **TODO**: kassiopaia: mysql_select_charset() & $this->conn() müssen noch => php7.x ready gemacht werden?
 #### fetch()
 
@@ -132,8 +132,8 @@ Fügt eine neue Row anhand eines assoziativen Arrays in eine DB-Table. Die Keys 
 - **author**: [z]biko
 - **version**: `2.5` 
 - **since**: `1.0` method added
-- **since**: `2.0` `26.05.2019` `inex` improved code, additional parameter and logging
-- **since**: `2.5` `27.09.2019` `inex` added fix for "NOW()" instead of NOW()
+- **since**: `2.0` `26.05.2019` `IneX` improved code, additional parameter and logging
+- **since**: `2.5` `27.09.2019` `IneX` added fix for "NOW()" instead of NOW()
 #### lastid()
 
 gibt die letzte Autoincrement ID zurück.
@@ -187,8 +187,8 @@ Führt ein SQL-Query aus
 ##### Tags
 - **version**: `2.1` 
 - **since**: `1.0` method added
-- **since**: `2.0` `06.11.2018` `inex` added mysql_affected_rows()-result for UPDATE-queries
-- **since**: `2.1` `07.08.2019` `inex` changed return mysql_insert_id() & mysql_affected_rows() to return row-id or true
+- **since**: `2.0` `06.11.2018` `IneX` added mysql_affected_rows()-result for UPDATE-queries
+- **since**: `2.1` `07.08.2019` `IneX` changed return mysql_insert_id() & mysql_affected_rows() to return row-id or true
 #### saveerror()
 
 Speichert SQL-Errors in der DB

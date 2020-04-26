@@ -20,9 +20,9 @@ zorg\Activities
 #### version
 * `3.0` 
 #### since
-* `1.0` 13.09.2009 initial release
-* `2.0` 18.08.2012 added RSS-Feed for Activities
-* `3.0` 16.05.2018 added Twitter-Notifications for new Activities
+* `1.0` `13.09.2009` initial release
+* `2.0` `18.08.2012` added RSS-Feed for Activities
+* `3.0` `16.05.2018` added Twitter-Notifications for new Activities
 
 ### Overview
 
@@ -56,11 +56,11 @@ Activity hinzufügen
 - **author**: IneX
 - **date**: 13.09.2009
 - **version**: `4.0` 
-- **since**: `1.0` 13.09.2009 initial release
-- **since**: `2.0` 16.05.2018 added Telegram Notification for new Activities
-- **since**: `2.1` 16.05.2018 Changed to new Telegram Notification-Method
-- **since**: `3.0` 02.09.2018 Added exception handling & boolean return, changed Activities to support Placeholders from strings.array.php
-- **since**: `4.0` 30.10.2018 Enabled self::checkAllowActivities() for User-ID, if "activities_allowed" is set to "ON"
+- **since**: `1.0` `13.09.2009` initial release
+- **since**: `2.0` `16.05.2018` added Telegram Notification for new Activities
+- **since**: `2.1` `16.05.2018` Changed to new Telegram Notification-Method
+- **since**: `3.0` `02.09.2018` Added exception handling & boolean return, changed Activities to support Placeholders from strings.array.php
+- **since**: `4.0` `30.10.2018` Enabled self::checkAllowActivities() for User-ID, if "activities_allowed" is set to "ON"
 - **global**: object	$db				Globales Class-Object mit allen MySQL-Methoden
 - **global**: object	$user			Globales Class-Object mit den User-Methoden & Variablen
 - **global**: object	$telegram		Globales Class-Object mit den Telegram-Methoden
@@ -80,8 +80,8 @@ den aktiven / auslösenden User sind! Deshalb nicht $user->id verwendet.
 - **author**: IneX
 - **date**: 13.09.2009
 - **version**: `2.0` 
-- **since**: `1.0` 13.09.2009 initial release
-- **since**: `2.0` 30.10.2018 method updated
+- **since**: `1.0` `13.09.2009` initial release
+- **since**: `2.0` `30.10.2018` method updated
 - **global**: object	$db 	Globales Class-Object mit allen MySQL-Methoden
 #### countActivities()
 
@@ -113,9 +113,9 @@ Activities Log
 - **author**: IneX
 - **date**: 13.09.2009
 - **version**: `2.1` 
-- **since**: `1.0` 13.09.2009 initial release
-- **since**: `2.0` 04.09.2018 Added exception handling & boolean return, added support for Activity-Placeholders from strings.array.php
-- **since**: `2.1` 05.12.2018 fixed wrong usage of t() causing a lot of log errors and broken activity-stream
+- **since**: `1.0` `13.09.2009` initial release
+- **since**: `2.0` `04.09.2018` Added exception handling & boolean return, added support for Activity-Placeholders from strings.array.php
+- **since**: `2.1` `05.12.2018` fixed wrong usage of t() causing a lot of log errors and broken activity-stream
 - **TODO**: Activity-Area wurde entfernt... ev. doch nötig?
 - **global**: object	$db				Globales Class-Object mit allen MySQL-Methoden
 #### getActivitiesDaily()
@@ -151,7 +151,7 @@ Activities als RSS ausgeben
 - **author**: IneX
 - **date**: 18.08.2012
 - **version**: `1.0` 
-- **since**: `1.0` 18.08.2012 initial release
+- **since**: `1.0` `18.08.2012` initial release
 - **global**: object	$db 	Globales Class-Object mit allen MySQL-Methoden
 #### getActivityOwner()
 
@@ -203,7 +203,7 @@ Triggers Telegram-Messenger updates for an Activity
 - **author**: IneX
 - **date**: 18.09.2018
 - **version**: `1.0` 
-- **since**: `1.0` 13.09.2009 method added
+- **since**: `1.0` `13.09.2009` method added
 - **global**: object	$user			Globales Class-Object mit den User-Methoden & Variablen
 - **global**: object	$telegram		Globales Class-Object mit den Telegram-Methoden
 #### rate()
@@ -243,8 +243,8 @@ Activity entfernen
 - **author**: IneX
 - **date**: 24.07.2018
 - **version**: `2.0` 
-- **since**: `1.0` 13.09.2009 initial release
-- **since**: `2.0` 24.07.2018 minor update to work with AJAX-Request
+- **since**: `1.0` `13.09.2009` initial release
+- **since**: `2.0` `24.07.2018` minor update to work with AJAX-Request
 - **global**: object	$user		Globales Class-Object mit den User-Methoden & Variablen
 - **global**: object	$db 		Globales Class-Object mit allen MySQL-Methoden
 #### unrate()
@@ -279,8 +279,8 @@ Activity aktualisieren
 - **author**: IneX
 - **date**: 16.05.2018
 - **version**: `2.0` 
-- **since**: `1.0` 16.05.2018 initial release
-- **since**: `2.0` 04.09.2018 enhanced method to work with updating new values
+- **since**: `1.0` `16.05.2018` initial release
+- **since**: `2.0` `04.09.2018` enhanced method to work with updating new values
 - **global**: object	$user		Globales Class-Object mit den User-Methoden & Variablen
 - **global**: object	$db 		Globales Class-Object mit allen MySQL-Methoden
 

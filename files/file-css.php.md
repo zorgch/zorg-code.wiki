@@ -5,7 +5,7 @@
 #### version
 `1.0` 
 #### since
-`1.0` `10.09.2019` `inex` file copied from /css/day.css & /css/night.css, uses ?sidebar=true trigger for page layout
+`1.0` `10.09.2019` `IneX` file copied from /css/day.css & /css/night.css, uses ?sidebar=true trigger for page layout
 
 
 
